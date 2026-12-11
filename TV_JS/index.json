@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "tvlive",
-  "updated": "2026-11-21T07:50:33+00:00",
+  "updated": "2026-12-11T11:10:25+00:00",
   "note": "TVLive 频道订阅清单。央视 / 卫视也在远程了，APK 里只剩这个接口地址。",
   "groups": [
     {
@@ -44,18 +44,18 @@
       "key": "anhui",
       "group": "安徽",
       "file": "anhui.js",
-      "count": 78,
-      "updated": "2026-11-21",
-      "sha256": "de955bbbeda03e0b91c496f73060e260bcaddbace7e61ae6134074c923b5a847",
+      "count": 0,
+      "updated": "2026-12-11",
+      "sha256": "5f62942896ed16e0e3ffeafbce148c9a0871bb77456b63977d14d461bf0f871f",
       "note": "安徽省、市、县级频道"
     },
     {
       "key": "beijing",
       "group": "北京",
       "file": "beijing.js",
-      "count": 21,
-      "updated": "2026-11-21",
-      "sha256": "33ba4521634767caf8abadd20e9595bbcd73d59bf6ce8c2d50dbdfcc011c6079",
+      "count": 0,
+      "updated": "2026-12-11",
+      "sha256": "13eddcba9fb57c1484d91e2f80bb28535c67849070ccd09fd6caf02b851a8727",
       "note": "BRTV 各频道（公开 IPTV 转发源，非官网直连）"
     },
     {
@@ -198,8 +198,8 @@
       "group": "海南",
       "file": "hainan.js",
       "count": 7,
-      "updated": "2026-11-10",
-      "sha256": "4f98c8e523ddf02225f03d7e10205e62a2d9c460de63dc16afbb0633fd344515",
+      "updated": "2026-12-11",
+      "sha256": "b954c18242193df10374669d6a9cccf6f341e75beb4f265828dd52484473a332",
       "note": "静态地址，无需解析"
     }
   ]
