@@ -27,11 +27,15 @@ class Candidate:
     speed: float = 0.0            # 稳态速度（判定依据）
     speed_avg: float = 0.0        # 全程平均速度，仅用于日志对照
     speed_peak: float = 0.0       # 最佳滑动窗口速度，抗抖动
+    speed_window: float = 0.0     # 实际测速窗口（秒）：窗口很短说明只是突发采样
     bitrate: float = 0.0          # 流自身码率 KB/s
+    bitrate_ratio: float = 0.0    # 速度 ÷ 码率，判定口径的核心指标
+    live_sig: tuple = ()          # 测速时那份播放列表的指纹（验活时比对是否推进）
+    live_at: float = 0.0          # 拿到那份列表的时间
     total_bytes: int = 0
     elapsed: float = 0.0
     reason: str = ""
-    reject_kind: str = ""         # 内容不合格：drm（加密）/ static（静止画面）/ vod（点播短片）
+    reject_kind: str = ""         # 内容不合格：drm / static / vod / audio / loop；直播失效：stale / edge
     status: int = 0               # HTTP 状态码，0 表示没拿到响应
     method: str = "HTTP测速"
     ts: str = ""                  # 测速完成时间

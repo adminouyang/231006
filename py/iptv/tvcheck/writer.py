@@ -231,6 +231,11 @@ def write_log(
     """sort.log：表头 + 逐条测速结果（含分辨率与对应阈值） + 统计。"""
     if settings.threshold_kbps:
         threshold_line = f"速度阈值: {fmt_num(settings.threshold_kbps)}KB/s（统一阈值）"
+    elif settings.bitrate_only:
+        threshold_line = (
+            f"速度阈值: 不看分辨率，只按流码率判（速度 ≥ 码率×{settings.bitrate_ratio:g}，"
+            f"保底 {settings.min_floor_kbps:g}KB/s；码率算不出来时退回「按分辨率阈值」）"
+        )
     else:
         threshold_line = f"速度阈值: 按分辨率判定 {describe_table()}"
 
@@ -239,7 +244,12 @@ def write_log(
         threshold_line,
         f"HTTPS验证: {settings.https_verify}",
     ]
-    if settings.bitrate_aware and settings.threshold_kbps is None:
+    if settings.bitrate_only and settings.threshold_kbps is None:
+        lines.append(
+            "判定基准: 速度 ÷ 流码率（1.05 表示只留 5% 缓冲；GitHub 机器在境外机房，"
+            "绝对速度只代表检测机那条链路，不代表你的宽带）"
+        )
+    elif settings.bitrate_aware and settings.threshold_kbps is None:
         lines.append(
             f"判定基准: 流码率优先（码率×{settings.bitrate_margin:g}，保底 "
             f"{settings.min_floor_kbps:g}KB/s，与分辨率阈值取较宽松者）"
@@ -255,7 +265,7 @@ def write_log(
     )
     if settings.weak_enabled:
         lines.append(
-            f"分级输出: 达标 = 速度 ≥ 阈值；临界 = 峰值 ≥ 阈值×{settings.weak_ratio:g}"
+            f"分级输出: 达标 = 速度 ≥ 目标；临界 = 峰值 ≥ 目标×{settings.weak_ratio:g}"
             f"（跨境链路测量偏低时不误杀，排在达标源之后）"
         )
     checks = []
@@ -265,11 +275,20 @@ def write_log(
         checks.append("纯音频")
     if settings.static_detect:
         checks.append("静止画面")
+    if settings.loop_detect:
+        checks.append("伪直播循环")
     if settings.min_live_seconds > 0:
         checks.append(f"点播短片(<{settings.min_live_seconds:.0f}s)")
     lines.append(
         "内容校验: " + ("、".join(checks) + " → 直接剔除（不写黑名单）" if checks else "关闭")
     )
+    if settings.live_check:
+        lines.append(
+            f"直播活性: 开启（列表 {settings.live_wait_max:g}s 内不推进 / 最后分片落后 "
+            f">{settings.live_stale_seconds:g}s / 边缘分片取不到 → 判停播，不写黑名单）"
+        )
+    else:
+        lines.append("直播活性: 关闭（速度达标即输出）")
 
     for c in rows:
         stamp = c.ts or started_at
@@ -278,7 +297,7 @@ def write_log(
         basis = c.basis or "分辨率阈值"
         if c.bitrate > 0:
             basis += f"（流码率 {c.bitrate:.0f}KB/s）"
-        if c.reject_kind:
+        if c.reject_kind and c.speed <= 0:
             # 内容不合格的源没跑完测速，速度和阈值都不具参考价值，只留客观量
             detail = f"数据量: {fmt_size(c.total_bytes)} | 总耗时: {c.elapsed:.2f}s"
             if c.resolution and c.resolution != UNKNOWN:
@@ -288,10 +307,16 @@ def write_log(
                 f"分辨率: {bucket} | 判定: {basis} | 速度: {c.speed:.2f}KB/s | "
                 f"阈值: {threshold:g}KB/s"
             )
+            if c.bitrate_ratio > 0:
+                detail += f" | 速度/码率: {c.bitrate_ratio:.2f}×"
             if c.speed_avg > 0 and c.speed > 0:
                 detail += f" | 均速: {c.speed_avg:.2f}KB/s"
             if c.speed_peak > 0:
                 detail += f" | 峰值: {c.speed_peak:.2f}KB/s"
+            if c.speed_window > 0:
+                # 窗口很短（如 0.3s）时这个速度只是突发采样，不代表能持续喂饱播放器
+                tail = "（突发）" if c.speed_window < 1.0 else ""
+                detail += f" | 窗口: {c.speed_window:.2f}s{tail}"
             detail += f" | 数据量: {fmt_size(c.total_bytes)} | 总耗时: {c.elapsed:.2f}s"
         if c.status >= 400:
             detail += f" | HTTP {c.status}"
@@ -313,6 +338,9 @@ def write_log(
                     "audio": "纯音频",
                     "static": "静止画面",
                     "vod": "点播短片",
+                    "loop": "伪直播循环",
+                    "stale": "直播已停更",
+                    "edge": "边缘分片不可用",
                 }.get(c.reject_kind, "内容不合格")
             else:
                 headline = reason.split("（", 1)[0]
@@ -324,7 +352,7 @@ def write_log(
     lines.append(
         "统计: 订阅源 {sources} | 原始地址 {raw} | 去重后 {uniq} | 黑名单跳过 {blocked} | "
         "测速 {tested} | 达标 {passed} | 临界 {weak} | 内容不合格 {rejected} | "
-        "状态码失效 {dead} | 耗时 {cost:.1f}s".format(
+        "其中直播失效 {stale} | 状态码失效 {dead} | 耗时 {cost:.1f}s".format(
             sources=stats.get("sources", 0),
             raw=stats.get("raw", 0),
             uniq=stats.get("uniq", 0),
@@ -333,6 +361,7 @@ def write_log(
             passed=stats.get("passed", 0),
             weak=stats.get("weak", 0),
             rejected=stats.get("rejected", 0),
+            stale=stats.get("stale", 0),
             dead=stats.get("dead", 0),
             cost=stats.get("cost", 0.0),
         )

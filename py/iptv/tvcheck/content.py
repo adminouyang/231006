@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import math
 import re
+from datetime import datetime
 from urllib.parse import urlparse
 
 from .resolution import UNKNOWN
@@ -141,6 +142,15 @@ def _media_sequence(text: str) -> int:
     return int(m.group(1)) if m else 0
 
 
+def has_media_sequence(text: str) -> bool:
+    """列表里有没有声明 EXT-X-MEDIA-SEQUENCE。
+
+    「列表没推进」这类判死必须建立在序列号上：有一类编码器把分片名固定成
+    1.ts…6.ts 原地覆盖，列表内容始终一样但直播是好的，只看内容会误杀。
+    """
+    return bool(re.search(r"#EXT-X-MEDIA-SEQUENCE:\s*\d+", text))
+
+
 def short_vod_reason(text: str, min_seconds: float) -> str:
     """点播且总时长不足时给出拒绝原因。
 
@@ -159,6 +169,105 @@ def short_vod_reason(text: str, min_seconds: float) -> str:
     if total < min_seconds:
         return f"点播短片（总时长 {total:.0f}s，非直播）"
     return ""
+
+
+# --------------------------------------------------------------------------- #
+# 直播活性：速度达标 ≠ 还在直播
+# --------------------------------------------------------------------------- #
+# 一批「测速漂亮、打开就停」的源有两个共同点：
+#   · 播放列表早就冻结（编码器停了），但分片还在 CDN 缓存里，下载飞快；
+#   · 或者列表在推进，但最新的边缘分片 404。
+# 这两个都能量出来：ENDLIST 之外还有两把尺子——时间戳新鲜度、列表是否推进。
+_PDT = re.compile(r"#EXT-X-PROGRAM-DATE-TIME:\s*(\S+)")
+_TARGET = re.compile(r"#EXT-X-TARGETDURATION:\s*([\d.]+)")
+_EXTINF = re.compile(r"#EXTINF:\s*([\d.]+)")
+
+
+def _parse_iso(value: str) -> float | None:
+    """把 EXT-X-PROGRAM-DATE-TIME 的 ISO8601 时间转成 Unix 秒。"""
+    text = value.strip().replace("Z", "+00:00").replace("z", "+00:00")
+    try:
+        return datetime.fromisoformat(text).timestamp()
+    except ValueError:
+        return None
+
+
+def playlist_end_time(text: str) -> float | None:
+    """播放列表「最后一个分片的结束时刻」，依据 EXT-X-PROGRAM-DATE-TIME。
+
+    时间戳可能只写在某个分片前面（常见：只在窗口开头写一次），
+    之后的分片靠 EXTINF 累加，所以取最后一次出现的时间戳 + 其后的时长之和。
+    """
+    base: float | None = None
+    extra = 0.0
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("#EXT-X-PROGRAM-DATE-TIME"):
+            m = _PDT.match(line)
+            if m:
+                parsed = _parse_iso(m.group(1))
+                if parsed is not None:
+                    base, extra = parsed, 0.0
+            continue
+        if line.startswith("#EXTINF"):
+            m = _EXTINF.match(line)
+            if m:
+                try:
+                    extra += float(m.group(1))
+                except ValueError:
+                    continue
+    if base is None:
+        return None
+    return base + extra
+
+
+def stale_reason(
+    text: str, now: float, limit: float, hard_limit: float = 86400.0
+) -> str:
+    """播放列表冻结时返回说明。
+
+    只认「落后几分钟到一天」这个区间：落后超过一天基本是编码器写错了时间戳
+    （1970、2010 之类），拿它判死会错杀，交给「列表是否推进」去复核。
+    """
+    if limit <= 0:
+        return ""
+    end = playlist_end_time(text)
+    if end is None:
+        return ""
+    lag = now - end
+    if lag <= limit or lag > hard_limit:
+        return ""
+    return f"直播已停更（最后分片在 {lag / 60:.0f} 分钟前，编码器可能已停）"
+
+
+def playlist_target_duration(text: str, fallback: float = 0.0) -> float:
+    """分片时长（EXT-X-TARGETDURATION），拿不到就用最长 EXTINF。"""
+    m = _TARGET.search(text)
+    if m:
+        try:
+            return float(m.group(1))
+        except ValueError:
+            pass
+    best = 0.0
+    for m in _EXTINF.finditer(text):
+        try:
+            best = max(best, float(m.group(1)))
+        except ValueError:
+            continue
+    return best or fallback
+
+
+def playlist_signature(text: str) -> tuple:
+    """播放列表指纹：序列号 + 首尾分片 + 分片数。变了就说明列表在推进。"""
+    segments = [
+        line.strip()
+        for line in text.splitlines()
+        if line.strip() and not line.startswith("#")
+    ]
+    seq = _media_sequence(text)
+    first = segments[0] if segments else ""
+    last = segments[-1] if segments else ""
+    return (seq, first, last, len(segments))
 
 
 def static_reason(stats, bucket: str = UNKNOWN) -> str:

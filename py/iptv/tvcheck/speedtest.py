@@ -25,7 +25,9 @@ from __future__ import annotations
 import re
 import threading
 import time
+import zlib
 from dataclasses import dataclass, field
+from email.utils import parsedate_to_datetime
 from typing import Iterator
 from urllib.parse import urljoin, urlparse
 
@@ -39,7 +41,12 @@ from .content import (
     payload_kind,
     playlist_audio_only,
     playlist_drm,
+    has_media_sequence,
+    playlist_end_time,
+    playlist_signature,
+    playlist_target_duration,
     short_vod_reason,
+    stale_reason,
     static_reason,
 )
 from .resolution import UNKNOWN, bucket_from_size, threshold_for
@@ -81,8 +88,31 @@ class TestResult:
     bitrate_kbps: float = 0.0  # 流自身码率 KB/s（实测优先，其次 BANDWIDTH 声明）
     basis: str = ""           # 判定依据：分辨率阈值 / 码率基准
     speed_peak: float = 0.0   # 最佳滑动窗口速度 KB/s
+    speed_window: float = 0.0 # 实际测速窗口（首次到末次收到数据的时间跨度），标明是否只是突发采样
     weak_ok: bool = False     # 未达硬阈值但属于「临界可用」
-    reject_kind: str = ""     # 内容不合格类型：drm / audio / static / vod
+    reject_kind: str = ""     # 内容不合格类型：drm / audio / static / vod / loop
+    bitrate_ratio: float = 0.0  # 实测「速度 ÷ 流码率」，判定口径的核心指标
+    live_sig: tuple = ()      # 测速时那份播放列表的指纹，复核时用来比对「有没有推进」
+    live_at: float = 0.0      # 拿到那份列表的时间（time.time()）
+
+
+@dataclass
+class LiveCheck:
+    """直播活性复核结果。"""
+
+    status: str = "unknown"   # live / vod / frozen / edge / unknown
+    reason: str = ""
+    lag: float = 0.0          # 列表最后分片落后服务器时间的秒数
+    advanced: bool = False    # 观察期内列表是否推进
+    waited: float = 0.0       # 为观察推进实际等待的秒数
+
+    @property
+    def bad(self) -> bool:
+        return self.status in ("frozen", "edge")
+
+    @property
+    def kind(self) -> str:
+        return {"frozen": "stale", "edge": "edge"}.get(self.status, "")
 
 
 @dataclass
@@ -285,13 +315,16 @@ class SpeedTester:
         return result
 
     def _finalize(self, result: TestResult, fallback_resolution: str) -> None:
-        """决定判定目标：分辨率阈值 与 流码率需求 取较宽松者。
+        """决定判定目标。
 
-        - 码率基准只在「显式指定了统一阈值」或「关掉 bitrate_aware」时失效。
-        - 默认取 min() 而不是替换：只放宽、绝不收紧已知高分辨率源的门槛，
-          避免修误杀的同时引入新的误杀。需要双向精确判定时用 --bitrate-strict。
-        - 三重下限：绝对保底、以及「档位阈值 × bitrate_min_ratio」，
-          防止 EXTINF 与实际时长不符之类算出的错误码率把门槛放得过松。
+        默认口径（bitrate_only）：
+            目标 = max(流码率 × bitrate_ratio, 保底速度, 档位阈值 × 0.2)
+        也就是「下载速度必须跑得比这个流本身吃得多一点」。分辨率阈值表不再参与——
+        它只能回答「人眼要多少带宽」，回答不了「这条流能不能连续喂饱」，
+        而且在境外机房里 1080p/465KB/s 会误杀码率只有 349KB/s 的真源。
+
+        码率拿不到（直连 TS、私有封装、EXTINF 缺失）时退回分辨率阈值表；
+        想两边都用（取较宽松者）用 --with-table 回到旧口径。
         """
         bucket = result.resolution or fallback_resolution or UNKNOWN
         result.resolution = bucket
@@ -299,27 +332,34 @@ class SpeedTester:
         target = tabled
         basis = f"{bucket} 阈值"
 
-        if (
-            self.s.bitrate_aware
-            and self.s.threshold_kbps is None
-            and result.bitrate_kbps > 0
-        ):
-            need = max(
-                result.bitrate_kbps * self.s.bitrate_margin,
-                self.s.min_floor_kbps,
-                tabled * self.s.bitrate_min_ratio,
-            )
-            if self.s.bitrate_strict:
+        if self.s.threshold_kbps is None and result.bitrate_kbps > 0:
+            if self.s.bitrate_only:
+                need = max(
+                    result.bitrate_kbps * self.s.bitrate_ratio,
+                    self.s.min_floor_kbps,
+                    tabled * self.s.bitrate_min_ratio,
+                )
                 target = need
-                basis = f"码率基准 {result.bitrate_kbps:.0f}×{self.s.bitrate_margin:g}"
-            elif need < tabled:
-                target = need
-                basis = f"码率基准 {result.bitrate_kbps:.0f}×{self.s.bitrate_margin:g}"
-            else:
-                basis = f"{bucket} 阈值（码率 {result.bitrate_kbps:.0f}）"
+                basis = f"码率判据 {result.bitrate_kbps:.0f}×{self.s.bitrate_ratio:g}"
+            elif self.s.bitrate_aware:
+                need = max(
+                    result.bitrate_kbps * self.s.bitrate_margin,
+                    self.s.min_floor_kbps,
+                    tabled * self.s.bitrate_min_ratio,
+                )
+                if self.s.bitrate_strict:
+                    target = need
+                    basis = f"码率基准 {result.bitrate_kbps:.0f}×{self.s.bitrate_margin:g}"
+                elif need < tabled:
+                    target = need
+                    basis = f"码率基准 {result.bitrate_kbps:.0f}×{self.s.bitrate_margin:g}"
+                else:
+                    basis = f"{bucket} 阈值（码率 {result.bitrate_kbps:.0f}）"
 
         result.threshold = target
         result.basis = basis
+        if result.bitrate_kbps > 0 and result.speed_kbps > 0:
+            result.bitrate_ratio = result.speed_kbps / result.bitrate_kbps
         result.ok = result.speed_kbps >= target
         result.weak_ok = False
         if result.ok:
@@ -339,6 +379,212 @@ class SpeedTester:
             )
         else:
             result.reason = short
+
+    # ------------------------------------------------------------------ #
+    # 直播活性复核（速度达标 ≠ 还在直播）
+    # ------------------------------------------------------------------ #
+    def check_live(
+        self, url: str, since: float = 0.0, since_sig: tuple = ()
+    ) -> LiveCheck:
+        """复核一个已达标/临界的源是否还在直播。
+
+        四把尺子，任何一把不过就判死（但只有明确的证据才判，网络抖动一律放行）：
+            1. 时间戳：播放列表里最后一个分片的结束时刻（EXT-X-PROGRAM-DATE-TIME
+               + 其后的 EXTINF）比服务器时间落后好几分钟 -> 编码器早就停了；
+            2. 推进：隔一个分片时长再拉一次列表，内容一字未变 -> 直播已经冻结；
+            3. 跨阶段比对：测速时拿到的那份列表（since/since_sig）与现在这份完全一致，
+               且相隔已超过两个分片时长 -> 冻结（分片 10s 的源不必再等一轮就有结论）；
+            4. 边缘：列表最新那个分片取不到（404 / 0 字节）-> 打开就停。
+        """
+        headers: dict = {}
+        verify = self.s.https_verify
+        text = base = ""
+        status = 0
+        served = 0.0
+        for plan_headers, plan_verify in self._plans(url):
+            headers, verify = plan_headers, plan_verify
+            text, base, status, served = self._live_playlist(url, headers, verify)
+            if text:
+                break
+        if not text:
+            # 复核没拿到列表，不能当成「已停播」——首轮已经证明分片下得动
+            reason = f"复核未取到列表（HTTP {status}）" if status >= 400 else ""
+            return LiveCheck(status="unknown", reason=reason)
+
+        if "#EXT-X-STREAM-INF" in text:
+            for _bw, variant, _bucket in self._variants(text, base)[: self.s.max_variants]:
+                sub, sub_base, sub_status, sub_served = self._live_playlist(
+                    variant, headers, verify
+                )
+                if sub and "#EXTINF" in sub:
+                    text, base, status = sub, sub_base, sub_status
+                    served = served or sub_served
+                    break
+            else:
+                return LiveCheck(status="unknown", reason="清晰度列表无可用变体")
+
+        if self.s.min_live_seconds > 0 and short_vod_reason(text, self.s.min_live_seconds):
+            return LiveCheck(status="vod")
+
+        now = served or time.time()
+        end = playlist_end_time(text)
+        lag = now - end if end else 0.0
+        stale = stale_reason(text, now, self.s.live_stale_seconds, self.s.live_stale_max)
+        if stale:
+            return LiveCheck(status="frozen", reason=stale, lag=lag)
+
+        target = playlist_target_duration(text)
+        advanced = False
+        waited = 0.0
+        # 分片太长（10s 一类的源站）就不等推进了，等一轮要十几秒，靠时间戳判
+        if (
+            "#EXT-X-ENDLIST" not in text
+            and 0 < target <= self.s.live_wait_max
+            and has_media_sequence(text)
+        ):
+            waited = max(target * 1.15, 3.0)
+            signature = playlist_signature(text)
+            self._sleep(waited)
+            fresh, fresh_base, _fresh_status, _fresh_served = self._live_playlist(
+                base, headers, verify
+            )
+            if fresh and "#EXT-X-STREAM-INF" not in fresh:
+                if playlist_signature(fresh) == signature:
+                    return LiveCheck(
+                        status="frozen",
+                        reason=f"播放列表 {waited:.0f}s 内没有任何推进（直播已冻结）",
+                        lag=lag,
+                        waited=waited,
+                    )
+                text, base, advanced = fresh, fresh_base, True
+
+        # 没等到推进（分片太长 / 带 ENDLIST）时，用「测速时那份列表」做跨阶段比对：
+        # 相隔已经超过两个分片时长还一字未变，说明列表根本没在滚动。
+        if (
+            not advanced
+            and waited <= 0
+            and since > 0
+            and since_sig
+            and "#EXT-X-ENDLIST" not in text
+            and has_media_sequence(text)
+        ):
+            gap = time.time() - since
+            if gap >= max(target * 2, 20.0) and playlist_signature(text) == tuple(since_sig):
+                return LiveCheck(
+                    status="frozen",
+                    reason=(
+                        f"播放列表与 {gap / 60:.1f} 分钟前的完全一致"
+                        "（MEDIA-SEQUENCE 未变），直播已冻结"
+                    ),
+                    lag=lag,
+                )
+
+        segments = [item for item in self._segments(text, base) if item[1] > 0]
+        if segments:
+            edge = segments[-1][0]
+            edge_status, size = self._peek(edge, headers, verify, 64 * 1024)
+            if edge_status >= 400 and urlparse(base).query and "?" not in edge:
+                # 部分源要求分片继承播放列表的 token
+                edge_status, size = self._peek(
+                    f"{edge}?{urlparse(base).query}", headers, verify, 64 * 1024
+                )
+            if edge_status >= 400:
+                return LiveCheck(
+                    status="edge",
+                    reason=f"直播边缘分片取不到（HTTP {edge_status}），打开会卡住",
+                    lag=lag,
+                    advanced=advanced,
+                    waited=waited,
+                )
+            if edge_status and size <= 0:
+                return LiveCheck(
+                    status="edge",
+                    reason="直播边缘分片为空（HTTP 200 但 0 字节）",
+                    lag=lag,
+                    advanced=advanced,
+                    waited=waited,
+                )
+        return LiveCheck(status="live", lag=lag, advanced=advanced, waited=waited)
+
+    def _live_playlist(
+        self, url: str, headers: dict, verify: bool
+    ) -> tuple[str, str, int, float]:
+        """复核用的一次播放列表读取：返回 (文本, 最终地址, 状态码, 服务器时间)。
+
+        no-cache 是必需的：列表命中 CDN 缓存会「一字未变」，看起来像停播。
+        """
+        cache_headers = {**headers, "Cache-Control": "no-cache", "Pragma": "no-cache"}
+        status = 0
+        served = 0.0
+        try:
+            with self._sem(url):
+                with self._session().get(
+                    url,
+                    headers=cache_headers,
+                    stream=True,
+                    verify=verify,
+                    timeout=(self.s.connect_timeout, self.s.read_timeout),
+                    allow_redirects=True,
+                ) as resp:
+                    status = resp.status_code
+                    served = self._server_time(resp)
+                    if status >= 400:
+                        return "", url, status, served
+                    pumped = self._pump(
+                        resp,
+                        time.monotonic() + self.s.read_timeout * 2,
+                        self.s.playlist_max_bytes,
+                        keep=self.s.playlist_max_bytes,
+                    )
+                    if not pumped.buf.lstrip(b"\xef\xbb\xbf \t\r\n").startswith(PLAYLIST_TAG):
+                        return "", resp.url or url, status, served
+                    text = pumped.buf.decode("utf-8", "ignore").lstrip("\ufeff")
+                    return text, resp.url or url, status, served
+        except Exception:  # noqa: BLE001 - 复核失败按未知处理，不判死
+            return "", url, status, served
+
+    @staticmethod
+    def _sleep(seconds: float) -> None:
+        """观察列表推进时的等待（自检里被替换掉，免得跑一轮要等十几秒）。"""
+        time.sleep(seconds)
+
+    @staticmethod
+    def _server_time(resp: requests.Response) -> float:
+        """取响应 Date 头（服务器时间），比本机时钟更接近源站视角。"""
+        raw = resp.headers.get("Date")
+        if not raw:
+            return 0.0
+        try:
+            return parsedate_to_datetime(raw).timestamp()
+        except (TypeError, ValueError):
+            return 0.0
+
+    def _peek(self, url: str, headers: dict, verify: bool, limit: int) -> tuple[int, int]:
+        """只读开头一点字节，确认分片真的取得回来。返回 (状态码, 字节数)。"""
+        cache_headers = {**headers, "Cache-Control": "no-cache"}
+        try:
+            with self._sem(url):
+                with self._session().get(
+                    url,
+                    headers=cache_headers,
+                    stream=True,
+                    verify=verify,
+                    timeout=(self.s.connect_timeout, self.s.read_timeout),
+                    allow_redirects=True,
+                ) as resp:
+                    status = resp.status_code
+                    if status >= 400:
+                        return status, 0
+                    got = 0
+                    for chunk in resp.iter_content(chunk_size=16384):
+                        if not chunk:
+                            continue
+                        got += len(chunk)
+                        if got >= limit:
+                            break
+                    return status, got
+        except Exception:  # noqa: BLE001 - 取不到不代表源已死
+            return 0, 0
 
     # ------------------------------------------------------------------ #
     # 单次请求
@@ -456,6 +702,11 @@ class SpeedTester:
                     status=status,
                 )
 
+        # 记下这份列表的指纹与时间：达标后复核时拿来比「有没有推进」，
+        # 省掉「再等一个分片时长」的成本（分片 10s 的源尤其重要）
+        live_sig = playlist_signature(playlist)
+        live_at = time.time()
+
         segments = self._segments(playlist, base)
         if not segments:
             return TestResult(
@@ -518,37 +769,19 @@ class SpeedTester:
                     status=status,
                 )
 
-        got = 0
-        probe = b""
-        bit_bytes = 0            # 只用「完整下载」的分片算码率
-        bit_seconds = 0.0
+        # 测直播边缘，不是列表开头：滑动窗口直播里最前面那几片是最老的，
+        # 编码器停了它们还躺在 CDN 缓存里，下得飞快却已经不能播。
         base_query = urlparse(base).query
-        for seg, duration in segments[: self.s.max_segments]:
-            if meter.nbytes >= self.s.max_bytes or time.monotonic() >= deadline:
-                break
-            limit = self.s.max_bytes - meter.nbytes
-            part = self._fetch_to_meter(seg, headers, verify, deadline, meter, limit)
-            if part.n <= 0 and base_query and "?" not in seg:
-                # 部分源要求分片继承播放列表的 token
-                part = self._fetch_to_meter(
-                    f"{seg}?{base_query}", headers, verify, deadline, meter, limit
-                )
-            if part.n > 0:
-                got += part.n
-                if not probe:
-                    probe = part.tap
-                if duration > 0:
-                    # 算码率优先用 Content-Length——不必把整个分片下完，省时间也更准
-                    if part.size > 0:
-                        bit_bytes += part.size
-                        bit_seconds += duration
-                    elif part.complete:
-                        bit_bytes += part.n
-                        bit_seconds += duration
-            else:
-                status = part.status or status
-                if got > 0:
-                    break
+        plan = self._edge_plan(segments, self.s.max_segments)
+        got, probe, taps, bit_bytes, bit_seconds, status = self._grab_plan(
+            plan, headers, verify, deadline, meter, base_query, status
+        )
+        if got <= 0 and len(segments) > len(plan):
+            # 边缘整段取不到（有的源最新分片延迟发布），退回上一段窗口再试一次
+            older = self._edge_plan(segments[: -self.s.max_segments], self.s.max_segments)
+            got, probe, taps, bit_bytes, bit_seconds, status = self._grab_plan(
+                older, headers, verify, deadline, meter, base_query, status
+            )
         if got <= 0:
             reason = "分片下载失败" + (f"（HTTP {status}）" if status >= 400 else "")
             return TestResult(
@@ -564,9 +797,80 @@ class SpeedTester:
             bitrate = bit_bytes / 1024.0 / bit_seconds
         elif declared_bps > 0:
             bitrate = declared_bps / 8.0 / 1024.0
+        loop = self.s.loop_detect and len(taps) >= 3 and len(set(taps)) == 1
         return self._measure(
-            url, meter, start, resolution, status, probe, bitrate, encrypted=aes128
+            url,
+            meter,
+            start,
+            resolution,
+            status,
+            probe,
+            bitrate,
+            encrypted=aes128,
+            loop=loop,
+            live_sig=live_sig,
+            live_at=live_at,
         )
+
+    @staticmethod
+    def _edge_plan(
+        segments: list[tuple[str, float]], count: int
+    ) -> list[tuple[str, float]]:
+        """挑要下载的分片：末尾（直播边缘）的 N 片，外加头部的 EXT-X-MAP 初始化段。
+
+        EXT-X-MAP 里是 fMP4 的 moov——丢了就探不出分辨率，还会被误判成纯音频，
+        所以初始化段永远跟着（时长记为 0，不参与码率计算）。
+        """
+        init = [item for item in segments if item[1] <= 0][:1]
+        media = [item for item in segments if item[1] > 0]
+        if not media:
+            return init[:1]
+        return init + media[-max(count, 1):]
+
+    def _grab_plan(
+        self,
+        plan: list[tuple[str, float]],
+        headers: dict,
+        verify: bool,
+        deadline: float,
+        meter: _Meter,
+        base_query: str,
+        status: int,
+    ) -> tuple[int, bytes, list[tuple[int, int]], int, float, int]:
+        """按计划下载分片，返回 (字节数, 探测样本, 分片指纹, 码率字节, 码率时长, 状态码)。"""
+        got = 0
+        probe = b""
+        taps: list[tuple[int, int]] = []   # (字节数, 内容指纹)，用于识别「伪直播」重复分片
+        bit_bytes = 0                      # 只用「完整下载」的分片算码率
+        bit_seconds = 0.0
+        for seg, duration in plan:
+            if meter.nbytes >= self.s.max_bytes or time.monotonic() >= deadline:
+                break
+            limit = self.s.max_bytes - meter.nbytes
+            part = self._fetch_to_meter(seg, headers, verify, deadline, meter, limit)
+            if part.n <= 0 and base_query and "?" not in seg:
+                # 部分源要求分片继承播放列表的 token
+                part = self._fetch_to_meter(
+                    f"{seg}?{base_query}", headers, verify, deadline, meter, limit
+                )
+            if part.n > 0:
+                got += part.n
+                if not probe:
+                    probe = part.tap
+                if duration > 0:
+                    taps.append((part.n, zlib.crc32(part.tap)))
+                    # 算码率优先用 Content-Length——不必把整个分片下完，省时间也更准
+                    if part.size > 0:
+                        bit_bytes += part.size
+                        bit_seconds += duration
+                    elif part.complete:
+                        bit_bytes += part.n
+                        bit_seconds += duration
+            else:
+                status = part.status or status
+                if got > 0:
+                    break
+        return got, probe, taps, bit_bytes, bit_seconds, status
 
     @staticmethod
     def _variants(playlist: str, base: str) -> list[tuple[int, str, str]]:
@@ -791,11 +1095,15 @@ class SpeedTester:
         probe: bytes = b"",
         bitrate: float = 0.0,
         encrypted: bool = False,
+        loop: bool = False,
+        live_sig: tuple = (),
+        live_at: float = 0.0,
     ) -> TestResult:
         """只负责给出客观测量值；是否达标交给 _finalize 判定。"""
         elapsed = time.monotonic() - start
         avg = meter.average_kbps(elapsed)
         steady = meter.steady_kbps(elapsed, self.s.warmup)
+        window = max(meter.last - meter.first, 0.0)
         total = meter.nbytes
         if total < self.s.min_bytes:
             return TestResult(
@@ -858,6 +1166,17 @@ class SpeedTester:
                 if not resolution and stats.height:
                     resolution = bucket_from_size(stats.width, stats.height)
 
+        if loop:
+            # 相邻分片内容完全一样：不是直播，是把同一段视频反复切片
+            return TestResult(
+                url=url,
+                reason="伪直播（相邻分片内容完全相同，只是循环播放）",
+                reject_kind="loop",
+                elapsed=elapsed,
+                total_bytes=total,
+                status=status,
+            )
+
         if not resolution and probe:
             # 播放列表没写分辨率时，直接从码流 SPS 里读
             resolution = probe_resolution(probe)
@@ -867,9 +1186,12 @@ class SpeedTester:
             speed_kbps=steady,
             speed_avg=avg,
             speed_peak=meter.peak_kbps(self.s.peak_window),
+            speed_window=window,
             total_bytes=total,
             elapsed=elapsed,
             status=status,
             resolution=resolution,
             bitrate_kbps=bitrate,
+            live_sig=live_sig,
+            live_at=live_at,
         )

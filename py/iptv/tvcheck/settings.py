@@ -44,6 +44,12 @@ class Settings:
     bitrate_min_ratio: float = 0.2         # 码率基准不得低于「档位阈值」的这个比例，防错误码率放太松
     bitrate_strict: bool = False           # True 时完全按码率判定（高码率源也会被收紧）
     min_floor_kbps: float = 100.0          # 任何源都不得低于此速度，挡住劣质源
+    # 2b) 默认判定口径：不再看分辨率阈值，只看「速度 / 流码率」这个比值。
+    #     GitHub runner 在境外机房，20MB/s 的读数对国内用户毫无参考价值；
+    #     而 349KB/s 的 1080p 源码率本来就只需要 366KB/s 就能播——按 465 判它反而误杀。
+    #     于是判据统一成：速度 ≥ 码率 × bitrate_ratio。
+    bitrate_only: bool = True
+    bitrate_ratio: float = 1.05            # 码率判据系数：1.05 = 留 5% 缓冲
     # 3) 首轮高并发会互相抢带宽，临界源用低并发补测一次
     retest: bool = True
     # 只有「差一点点」的源才值得补测：临界源（≥60%）已经会输出，
@@ -65,7 +71,21 @@ class Settings:
     reject_drm: bool = True                # 拒绝 DRM 加密载荷 / 不可解的加密播放列表
     reject_audio: bool = True              # 拒绝只有音频轨的源（广播频道不是电视频道）
     static_detect: bool = True             # 拒绝静止画面（帧大小中位数极低）
+    loop_detect: bool = True               # 拒绝「伪直播」：采样分片内容完全相同
     min_live_seconds: float = 600.0        # 点播列表总时长低于此值视为短片，0 表示不限制
+
+    # ---- 直播活性校验（速度达标 ≠ 能一直播）----
+    # 实测一批源：0.28s 下完 6MB（21MB/s）、分片 HTTP 200，但打开就停住。
+    # 原因是测速只证明「能下载」，不证明「还在直播」：
+    #   · 编码器早已停机，播放列表冻结，旧分片还在 CDN 缓存里，下载飞快
+    #   · 播放列表在推进，但最新的边缘分片 404 / 一直挂着
+    # 因此达标源再复核一次：列表是否推进、边缘分片是否可取、时间戳是否新鲜。
+    live_check: bool = True
+    live_stale_seconds: float = 180.0      # 最后分片落后服务器时间超过这么多秒 -> 判停更
+    live_stale_max: float = 86400.0        # 落后超过 1 天视为时间戳本身不可信，不据此判死
+    live_wait_max: float = 9.0             # 分片时长超过此值就不做「等一轮看列表是否推进」
+    live_workers: int = 48                 # 复核并发（复核里有真实等待，不能开太大）
+    live_max: int = 4000                   # 复核数量上限
 
     # ---- 并发 ----
     workers: int = 96
@@ -173,6 +193,31 @@ def parse_args(argv: list[str] | None = None) -> Settings:
         "--bitrate-margin", type=float, default=None, help="码率冗余系数，默认 1.35"
     )
     parser.add_argument(
+        "--bitrate-ratio",
+        type=float,
+        default=None,
+        help="码率判据系数，默认 1.05（速度必须 ≥ 流码率×该系数）",
+    )
+    parser.add_argument(
+        "--with-table",
+        action="store_true",
+        help="重新把分辨率阈值表纳入判定（默认只看速度/码率比值）",
+    )
+    parser.add_argument(
+        "--no-live-check",
+        action="store_true",
+        help="不做直播活性复核（默认复核播放列表是否推进、边缘分片是否可取）",
+    )
+    parser.add_argument(
+        "--live-stale",
+        type=float,
+        default=None,
+        help="播放列表时间戳落后多少秒判为停更，默认 180",
+    )
+    parser.add_argument(
+        "--no-loop-check", action="store_true", help="保留伪直播（采样分片内容完全相同的源）"
+    )
+    parser.add_argument(
         "--floor", type=float, default=None, help="最低速度要求 KB/s，默认 100"
     )
     parser.add_argument(
@@ -240,6 +285,16 @@ def parse_args(argv: list[str] | None = None) -> Settings:
         s.warmup = max(args.warmup, 0.0)
     if args.bitrate_margin:
         s.bitrate_margin = max(args.bitrate_margin, 1.0)
+    if args.bitrate_ratio:
+        s.bitrate_ratio = max(args.bitrate_ratio, 1.0)
+    if args.with_table:
+        s.bitrate_only = False
+    if args.no_live_check:
+        s.live_check = False
+    if args.live_stale is not None:
+        s.live_stale_seconds = max(args.live_stale, 0.0)
+    if args.no_loop_check:
+        s.loop_detect = False
     if args.floor is not None:
         s.min_floor_kbps = max(args.floor, 0.0)
     if args.no_retest:
@@ -263,7 +318,9 @@ def parse_args(argv: list[str] | None = None) -> Settings:
         s.strict = True
         s.warmup = 0.0
         s.bitrate_aware = False
+        s.bitrate_only = False
         s.retest = False
         s.weak_enabled = False
+        s.live_check = False
         s.soft_window = 1.0
     return s
