@@ -450,6 +450,37 @@ def run_selftest() -> int:
     strict_batch += [_mk("720p", 800.0 - i, f"y{i}") for i in range(2)]
     _check(len(pick_items(strict_batch, strict_q)) == 6, "--no-tier-fill 时严格按 4+2 输出")
 
+    # 同源去重：域名与 IP 指向同一台机器的两个地址，只能占一个名额
+    twin = [
+        Candidate(name="CCTV1", name_key="cctv1", group="央视频道", resolution="1080p",
+                  ok=True, speed=2200.0, url="http://sagrad.org:8181/cctv1.m3u8",
+                  host_key="204.12.221.218:8181", ts="now"),
+        Candidate(name="CCTV1", name_key="cctv1", group="央视频道", resolution="1080p",
+                  ok=True, speed=2100.0, url="http://204.12.221.218:8181/cctv1.m3u8",
+                  host_key="204.12.221.218:8181", ts="now"),
+    ]
+    twin += [
+        Candidate(name="CCTV1", name_key="cctv1", group="央视频道", resolution="1080p",
+                  ok=True, speed=1000.0, url="http://b/other.m3u8",
+                  host_key="1.2.3.4:80", ts="now"),
+    ]
+    twin += [_mk("720p", 500.0 - i, f"t{i}") for i in range(2)]
+    merged = pick_items(twin, quota)
+    _check(len(merged) == 4, f"同机两个地址只算一个（实际输出 {len(merged)} 个）")
+    _check(
+        sum(1 for c in merged if c.host_key == "204.12.221.218:8181") == 1,
+        "同一台机器只保留一条",
+    )
+    _check(
+        any(c.speed == 2200.0 for c in merged) and not any(c.speed == 2100.0 for c in merged),
+        "同机合并保留 2200KB/s，丢掉 2100KB/s",
+    )
+
+    # 同主机不同端口是两条不同的源，不能被当成重复
+    ports = [_mk("1080p", 900.0, "p1"), _mk("1080p", 800.0, "p2")]
+    ports[0].host_key, ports[1].host_key = "112.85.93.3:7788", "112.85.93.3:9981"
+    _check(len(pick_items(ports, quota)) == 2, "同主机不同端口不合并")
+
     # TS 层：PMT 里只有音频 stream_type 时，必须能解析出来
     def _psi(pid: int, table_id: int, body: bytes) -> bytes:
         size = len(body)

@@ -94,6 +94,9 @@ class TestResult:
     bitrate_ratio: float = 0.0  # 实测「速度 ÷ 流码率」，判定口径的核心指标
     live_sig: tuple = ()      # 测速时那份播放列表的指纹，复核时用来比对「有没有推进」
     live_at: float = 0.0      # 拿到那份列表的时间（time.time()）
+    hops: int = 0             # 重定向跳数
+    final_host: str = ""      # 重定向末端 host:port，和原地址不同就说明是「套娃中转」
+    final_url: str = ""       # 重定向末端完整地址
 
 
 @dataclass
@@ -604,6 +607,11 @@ class SpeedTester:
         )
         status = 0
         meter = _Meter()
+        # 记下重定向链：一头是「套娃中转」（301→阿里云→302→境外:82），
+        # 另一头是 CDN 调度。哪怕本机测得飞快，跳数多、末端换机房都值得在日志里留证。
+        hops = len(resp.history)
+        final_host = urlparse(resp.url or url).netloc
+        final_url = resp.url if hops else ""
         try:
             status = resp.status_code
             if status >= 400:
@@ -624,9 +632,11 @@ class SpeedTester:
                 )
 
             if head.buf.lstrip(b"\xef\xbb\xbf \t\r\n").startswith(PLAYLIST_TAG):
-                return self._test_playlist(
+                result = self._test_playlist(
                     url, resp.url, head, resp, meter, headers, verify, start, deadline, status
                 )
+                result.hops, result.final_host, result.final_url = hops, final_host, final_url
+                return result
 
             if self._is_error_body(head.buf):
                 return TestResult(
@@ -654,7 +664,9 @@ class SpeedTester:
         finally:
             resp.close()
 
-        return self._measure(url, meter, start, "", status, probe)
+        result = self._measure(url, meter, start, "", status, probe)
+        result.hops, result.final_host, result.final_url = hops, final_host, final_url
+        return result
 
     # ------------------------------------------------------------------ #
     # HLS

@@ -32,6 +32,10 @@ class Candidate:
     bitrate_ratio: float = 0.0    # 速度 ÷ 码率，判定口径的核心指标
     live_sig: tuple = ()          # 测速时那份播放列表的指纹（验活时比对是否推进）
     live_at: float = 0.0          # 拿到那份列表的时间
+    host_key: str = ""            # 同源去重键：解析到的 IP（解析不到时退回 host:port）
+    hops: int = 0                 # 重定向跳数，0 表示直连
+    final_host: str = ""          # 重定向末端 host:port，和 url 不同说明是「套娃中转」
+    final_url: str = ""           # 重定向末端的完整地址
     total_bytes: int = 0
     elapsed: float = 0.0
     reason: str = ""

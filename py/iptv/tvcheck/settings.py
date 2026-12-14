@@ -118,6 +118,10 @@ class Settings:
     limit: int = 0                         # >0 时只处理前 N 个源，便于调试
     skip_test: bool = False                # 只做合并/改名，不测速
     self_test: bool = False                # 离线自检
+    # 国内定稿：读上轮产出（如 GitHub 产出的 tv.txt），用本机网络重测一遍。
+    # GitHub runner 在境外机房，"20MB/s" 只说明那台机器到源的通路；
+    # 国内外链路差异、82/8181 端口封锁、多级中转都会让这个读数彻底失真。
+    recheck_file: Path | None = None
 
     @property
     def subscribe_file(self) -> Path:
@@ -146,6 +150,10 @@ class Settings:
     @property
     def ipv6_dir(self) -> Path:
         return self.output_dir / "ipv6"
+
+    @property
+    def recheck_dir(self) -> Path:
+        return self.output_dir / "recheck"
 
 
 def parse_args(argv: list[str] | None = None) -> Settings:
@@ -251,6 +259,12 @@ def parse_args(argv: list[str] | None = None) -> Settings:
         default=None,
         help="点播列表最短时长（秒），低于此值视为短片，默认 600；0 表示不限制",
     )
+    parser.add_argument(
+        "--recheck",
+        default=None,
+        metavar="FILE",
+        help="国内定稿：读已有 tv.txt / m3u，用本机网络重测后输出到 output/recheck/",
+    )
     args = parser.parse_args(argv)
 
     s = Settings()
@@ -313,6 +327,11 @@ def parse_args(argv: list[str] | None = None) -> Settings:
         s.static_detect = False
     if args.min_live is not None:
         s.min_live_seconds = max(args.min_live, 0.0)
+    if args.recheck:
+        # 复核模式：不拉订阅、不并 local.txt，也不写黑名单——
+        # 本机连不上只说明「你的链路到不了」，不代表这条源对所有人失效。
+        s.recheck_file = Path(args.recheck).expanduser()
+        s.include_local = False
     if args.strict:
         # 一次性回到旧行为：不剔慢启动、不按码率放宽、不重测、短窗口、不要临界源
         s.strict = True

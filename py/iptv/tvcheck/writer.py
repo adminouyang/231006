@@ -70,8 +70,16 @@ def pick_items(items: list[Candidate], settings: Settings) -> list[Candidate]:
     chosen: list[Candidate] = []
     used: dict[str, int] = {}
     overflow: list[Candidate] = []
+    seen_src: set[str] = set()
 
     for c in ordered:
+        # 同源去重：同一台服务器（同 IP 同端口）在一个频道里只留较快的一条。
+        # 例：sagrad.org:8181 与 204.12.221.218:8181 其实是同一台机器。
+        src = c.host_key or c.url
+        if src in seen_src:
+            continue
+        seen_src.add(src)
+
         bucket = c.resolution or UNKNOWN
         if len(chosen) >= total or used.get(bucket, 0) >= quota.get(bucket, total):
             overflow.append(c)
@@ -148,7 +156,10 @@ def truncation_report(
 
     dropped_rows: list[tuple[int, str, int, str]] = []
     short = 0
+    same_host = 0
     for items in buckets.values():
+        keys = [c.host_key or c.url for c in items]
+        same_host += len(keys) - len(set(keys))
         picked = pick_items(items, settings)
         if len(picked) < settings.max_urls_per_channel:
             short += 1
@@ -181,6 +192,11 @@ def truncation_report(
     if short:
         lines.append(
             f"凑不满: {short} 个频道的可用地址不足 {settings.max_urls_per_channel} 个"
+        )
+    if same_host:
+        lines.append(
+            f"同源合并: {same_host} 个地址与同频道内另一条指向同一台服务器"
+            "（同 IP 同端口），只保留较快的一条——多条同机地址对播放没有备份价值"
         )
     return lines
 
@@ -317,6 +333,10 @@ def write_log(
                 # 窗口很短（如 0.3s）时这个速度只是突发采样，不代表能持续喂饱播放器
                 tail = "（突发）" if c.speed_window < 1.0 else ""
                 detail += f" | 窗口: {c.speed_window:.2f}s{tail}"
+            if c.hops:
+                # 多级中转：本身可能正常（CDN 调度），但配合「域外测速快、国内打不开」
+                # 这类症状时，这一项是判断「套娃源」的第一手证据
+                detail += f" | 链路: {c.hops} 跳到 {c.final_host}"
             detail += f" | 数据量: {fmt_size(c.total_bytes)} | 总耗时: {c.elapsed:.2f}s"
         if c.status >= 400:
             detail += f" | HTTP {c.status}"
