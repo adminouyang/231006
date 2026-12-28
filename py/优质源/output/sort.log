@@ -1,626 +1,748 @@
-测速日志 2026-12-28 00:28:23
+测速日志 2026-12-28 09:28:40
 速度阈值: 300KB/s
 HTTPS验证: False
 
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 安徽卫视, https://iptv.catvod.com/catvod.php?id=ahws
-   速度: 4893.55KB/s | 数据量: 4.9KB | 总耗时: 0.04s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: CCTV6, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
-   速度: 6548.83KB/s | 数据量: 6.5KB | 总耗时: 0.15s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 安徽卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: CCTV2, http://cdn5.163189.xyz/163189/cctv2
+   速度: 75.20KB/s | 数据量: 0.1KB | 总耗时: 0.05s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: CCTV12, http://cdn5.163189.xyz/163189/cctv12
+   速度: 76.17KB/s | 数据量: 0.1KB | 总耗时: 0.05s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: CCTV16, http://cdn5.163189.xyz/163189/cctv16-2
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: 北京卫视, https://iptv.catvod.com/catvod.php?id=bjws
+   速度: 3517.38KB/s | 数据量: 4.9KB | 总耗时: 0.05s | 证书: 有效
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: 海峡卫视, http://cdn5.163189.xyz/163189/hxws2
+   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: CCTV1, http://cdn5.163189.xyz/163189/rthk33
+   速度: 73.24KB/s | 数据量: 0.1KB | 总耗时: 0.16s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: 海峡卫视, http://cdn5.163189.xyz/163189/hxws
+   速度: 112.30KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: 云南卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
+   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.15s | 证书: 有效
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: 安徽卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
    速度: 6479.49KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: CCTV8, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8
-   速度: 6547.85KB/s | 数据量: 6.5KB | 总耗时: 0.17s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: CCTV3, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8
-   速度: 6436.52KB/s | 数据量: 6.4KB | 总耗时: 0.17s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 辽宁卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
-   速度: 6477.54KB/s | 数据量: 6.5KB | 总耗时: 0.18s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 云南卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
-   速度: 6439.45KB/s | 数据量: 6.4KB | 总耗时: 0.13s | 证书: 有效
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: CCTV16, http://cdn5.163189.xyz/163189/cctv16-2
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.36s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: CCTV1, http://cdn5.163189.xyz/163189/rthk33
-   速度: 73.24KB/s | 数据量: 0.1KB | 总耗时: 0.36s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 海峡卫视, http://cdn5.163189.xyz/163189/hxws
-   速度: 112.30KB/s | 数据量: 0.1KB | 总耗时: 0.14s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 广西卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
-   速度: 6479.49KB/s | 数据量: 6.5KB | 总耗时: 0.12s | 证书: 有效
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: CCTV12, http://cdn5.163189.xyz/163189/cctv12
-   速度: 76.17KB/s | 数据量: 0.1KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: CCTV2, http://cdn5.163189.xyz/163189/cctv2
-   速度: 75.20KB/s | 数据量: 0.1KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 海峡卫视, http://cdn5.163189.xyz/163189/hxws2
-   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.16s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 凤凰资讯, http://cdn5.163189.xyz/163189/fhzx
-   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 凤凰香港, http://cdn5.163189.xyz/163189/fhhk
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: CCTV6, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
+   速度: 6548.83KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: CCTV8, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8
+   速度: 6547.85KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: CCTV3, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8
+   速度: 6436.52KB/s | 数据量: 6.4KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: 辽宁卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
+   速度: 6477.54KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:43] ✅ HTTPS测速成功: 广西卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
+   速度: 6479.49KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: 凤凰中文, http://cdn5.163189.xyz/163189/fhzw
+   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: TVBPlus, http://cdn5.163189.xyz/163189/tvbp
+   速度: 261.72KB/s | 数据量: 0.3KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: 凤凰香港, http://cdn5.163189.xyz/163189/fhhk
    速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVBPlus, http://cdn5.163189.xyz/163189/tvbp
-   速度: 261.72KB/s | 数据量: 0.3KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVB星河, http://cdn5.163189.xyz/163189/tvbxh2
-   速度: 263.67KB/s | 数据量: 0.3KB | 总耗时: 0.04s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: TVBPearl, http://cdn5.163189.xyz/163189/mztvtt
-   速度: 666.99KB/s | 数据量: 0.7KB | 总耗时: 0.08s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 凤凰中文, http://cdn5.163189.xyz/163189/fhzw
-   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.11s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: TVBPlus, http://cdn5.163189.xyz/163189/tvbpvtt
-   速度: 673.83KB/s | 数据量: 0.7KB | 总耗时: 0.08s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVB星河, http://cdn5.163189.xyz/163189/tvbxh
-   速度: 73.24KB/s | 数据量: 0.1KB | 总耗时: 0.10s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/fct
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: 凤凰资讯, http://cdn5.163189.xyz/163189/fhzx
+   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:43] ✅ 通过阈值 HTTP测速: TVBPearl, http://cdn5.163189.xyz/163189/mztvtt
+   速度: 666.99KB/s | 数据量: 0.7KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:43] ✅ 通过阈值 HTTP测速: TVBPlus, http://cdn5.163189.xyz/163189/tvbpvtt
+   速度: 673.83KB/s | 数据量: 0.7KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: TVB星河, http://cdn5.163189.xyz/163189/tvbxh2
+   速度: 263.67KB/s | 数据量: 0.3KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/fct
    速度: 71.29KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/jade
-   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/fct2
-   速度: 260.74KB/s | 数据量: 0.3KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVBS新闻台, http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: TVBS亚洲, http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVBS亚洲, http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: ViuTV, http://cdn5.163189.xyz/163189/viu
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: TVBS新闻台, http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:43] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/fct2
+   速度: 260.74KB/s | 数据量: 0.3KB | 总耗时: 0.10s | 阈值: 300KB/s
+[2026-12-28 09:28:43] ✅ 通过阈值 HTTP测速: TVBS亚洲, http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
+   速度: 397.46KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: TVB星河, http://cdn5.163189.xyz/163189/tvbxh
+   速度: 73.24KB/s | 数据量: 0.1KB | 总耗时: 0.11s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: ViuTV, http://cdn5.163189.xyz/163189/viu
    速度: 657.23KB/s | 数据量: 0.7KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: TVBS亚洲, http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: 南方卫视, http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
-   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:28] 🚫 未达阈值 HTTP测速: 北京体育休闲, http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
-   速度: 192.38KB/s | 数据量: 0.2KB | 总耗时: 0.36s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 中天新闻台, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.07s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 三立新闻台, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 中视新闻, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: 民视新闻台, http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ 通过阈值 HTTP测速: 民视新闻台, http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:28] ✅ HTTPS测速成功: 民视新闻台, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 东森超视, http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 东森超视, http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 东森财经新闻台, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 中天新闻台, https://gh-proxy.com/raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.17s | 证书: 有效
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 龙华洋片, http://cdn5.163189.xyz/163189/lhyp
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 华视, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 证书: 有效
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 龙华偶像, http://cdn5.163189.xyz/163189/lhox
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.10s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 龙华戏剧, http://cdn5.163189.xyz/163189/lhxj
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.10s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 龙华电影, http://cdn5.163189.xyz/163189/lhdy
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 台视, http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 中视, http://37.27.111.214:8080/live/7/hls.m3u8
-   速度: 324.22KB/s | 数据量: 0.3KB | 总耗时: 0.35s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 台视新闻台, http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 东森美洲卫视, http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 龙华经典, http://cdn5.163189.xyz/163189/lhjd
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.13s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 东森美洲卫视, http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
-   速度: 227.54KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 台视新闻, http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 港台电视32, https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-   速度: 293.95KB/s | 数据量: 0.3KB | 总耗时: 0.15s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 港台电视31, https://cdn5.163189.xyz/live/rthk31/stream.m3u8
-   速度: 293.95KB/s | 数据量: 0.3KB | 总耗时: 0.16s | 证书: 有效
-[2026-12-28 00:28:29] ✅ 通过阈值 HTTP测速: 靖天戏剧台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
-   速度: 576.17KB/s | 数据量: 0.6KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:29] 🚫 未达阈值 HTTP测速: 人间卫视, http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-   速度: 4.67KB/s | 数据量: 0.6KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: China Travel, https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-   速度: 613.28KB/s | 数据量: 0.6KB | 总耗时: 0.19s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: CNA, https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-   速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: France 24 English, https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-   速度: 821.29KB/s | 数据量: 0.8KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: 香港卫视, https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
-   速度: 317.38KB/s | 数据量: 0.3KB | 总耗时: 0.77s | 证书: 有效
-[2026-12-28 00:28:29] ✅ HTTPS测速成功: France 24 Français, https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-   速度: 821.29KB/s | 数据量: 0.8KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:30] ✅ HTTPS测速成功: CGTN Documentary, https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-   速度: 424.80KB/s | 数据量: 0.4KB | 总耗时: 0.62s | 证书: 有效
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: 大立电视台, http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-   速度: 808.59KB/s | 数据量: 0.8KB | 总耗时: 0.57s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: CGTN法语, http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: 南方卫视, http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
-   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 1.74s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: CGTN, http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-   速度: 402.34KB/s | 数据量: 0.4KB | 总耗时: 0.62s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ HTTPS测速成功: 耀才财经, https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
-   速度: 147.46KB/s | 数据量: 0.1KB | 总耗时: 0.80s | 证书: 无效
-[2026-12-28 00:28:30] 🚫 未达阈值 HTTP测速: 河南卫视, http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=b31ad7aa91037bb434bd1fef961020b7&wsTime=1798380247&wsSession=54c82087ab07b4958bd235ec-179836584830740&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647433642575
-   速度: 0.00KB/s | 数据量: 0.0KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: 东南卫视, http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 0.78s | 阈值: 300KB/s
-[2026-12-28 00:28:30] ✅ 通过阈值 HTTP测速: 凤凰中文, http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
-   速度: 330.08KB/s | 数据量: 0.3KB | 总耗时: 0.74s | 阈值: 300KB/s
-[2026-12-28 00:28:31] ✅ HTTPS测速成功: 格尔木新闻综合, https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
-   速度: 349.61KB/s | 数据量: 0.3KB | 总耗时: 0.84s | 证书: 有效
-[2026-12-28 00:28:31] ✅ HTTPS测速成功: CGTN记录, https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
-   速度: 402.34KB/s | 数据量: 0.4KB | 总耗时: 0.97s | 证书: 有效
-[2026-12-28 00:28:31] ✅ 通过阈值 HTTP测速: 重庆卫视, http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612271803/app_2/_definst_/ls_2.stream/chunklist.m3u8
-   速度: 1134.77KB/s | 数据量: 1.1KB | 总耗时: 0.57s | 阈值: 300KB/s
-[2026-12-28 00:28:31] 🚫 未达阈值 HTTP测速: 乐至综合, http://175.155.106.72:89/live1/live1.m3u8?zsicd
-   速度: 254.88KB/s | 数据量: 0.3KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:31] ✅ HTTPS测速成功: 德化电视台, https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
-   速度: 476.56KB/s | 数据量: 0.5KB | 总耗时: 1.08s | 证书: 有效
-[2026-12-28 00:28:31] ✅ HTTPS测速成功: 熊猫直播, https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
-   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 0.86s | 证书: 有效
-[2026-12-28 00:28:31] 🚫 未达阈值 HTTP测速: 叙州新闻综合, http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8?zsicd
-   速度: 258.79KB/s | 数据量: 0.3KB | 总耗时: 0.61s | 阈值: 300KB/s
-[2026-12-28 00:28:31] 🚫 未达阈值 HTTP测速: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.32s | 阈值: 300KB/s
-[2026-12-28 00:28:32] 🚫 未达阈值 HTTP测速: 青川综合, http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 0.52s | 阈值: 300KB/s
-[2026-12-28 00:28:32] 🚫 未达阈值 HTTP测速: 广安公共, http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
-   速度: 1.22KB/s | 数据量: 0.3KB | 总耗时: 1.07s | 阈值: 300KB/s
-[2026-12-28 00:28:32] ✅ HTTPS测速成功: 香港卫视, https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
-   速度: 434.57KB/s | 数据量: 0.4KB | 总耗时: 0.68s | 证书: 有效
-[2026-12-28 00:28:32] 🚫 未达阈值 HTTP测速: 井研综合, http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 1.68s | 阈值: 300KB/s
-[2026-12-28 00:28:32] 🚫 未达阈值 HTTP测速: 津南一套, http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.93s | 阈值: 300KB/s
-[2026-12-28 00:28:33] 🚫 未达阈值 HTTP测速: 固镇新闻, http://www.guzhenm.com:7001/hls/hd-live.m3u8
-   速度: 181.64KB/s | 数据量: 0.2KB | 总耗时: 0.67s | 阈值: 300KB/s
-[2026-12-28 00:28:33] ✅ 通过阈值 HTTP测速: 广东体育, http://cdn2.163189.xyz/live/gdty/stream.m3u8
-   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.18s | 阈值: 300KB/s
-[2026-12-28 00:28:33] ✅ 通过阈值 HTTP测速: 广东珠江, http://cdn2.163189.xyz/live/gdzj/stream.m3u8
-   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:33] ✅ HTTPS测速成功: 广西国际, https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-   速度: 179.69KB/s | 数据量: 0.2KB | 总耗时: 0.31s | 证书: 有效
-[2026-12-28 00:28:33] 🚫 未达阈值 HTTP测速: 湖南国际频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mzk0NDQ1JnV1aWQ9OTBlNTA1MzRiNzdhNGNlZmIzYmZkZmY5ZTg4ZDhhNDQmcz03MWMwM2I2ZTI0NTc0NWY4MzY4OWYxMjIwYjE4OGU2ZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.85s | 阈值: 300KB/s
-[2026-12-28 00:28:34] ✅ HTTPS测速成功: RT News（英语国际）, https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-   速度: 18853.27KB/s | 数据量: 453.6KB | 总耗时: 0.63s | 证书: 有效
-[2026-12-28 00:28:34] 🚫 未达阈值 HTTP测速: 南宁都市生活, http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-   速度: 272.46KB/s | 数据量: 0.3KB | 总耗时: 0.78s | 阈值: 300KB/s
-[2026-12-28 00:28:34] 🚫 未达阈值 HTTP测速: 来宾综合, http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
-   速度: 0.69KB/s | 数据量: 0.1KB | 总耗时: 0.79s | 阈值: 300KB/s
-[2026-12-28 00:28:34] 🚫 未达阈值 HTTP测速: 汶川新闻综合, http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 3.07s | 阈值: 300KB/s
-[2026-12-28 00:28:34] ✅ 通过阈值 HTTP测速: 象山综合, http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
-   速度: 1006.84KB/s | 数据量: 1.0KB | 总耗时: 0.76s | 阈值: 300KB/s
-[2026-12-28 00:28:35] ✅ 通过阈值 HTTP测速: 新沂新闻, http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
-   速度: 370.12KB/s | 数据量: 0.4KB | 总耗时: 0.63s | 阈值: 300KB/s
-[2026-12-28 00:28:35] ✅ 通过阈值 HTTP测速: 南京教科, http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-   速度: 575.20KB/s | 数据量: 0.6KB | 总耗时: 0.96s | 阈值: 300KB/s
-[2026-12-28 00:28:35] ✅ 通过阈值 HTTP测速: 新沂生活, http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
-   速度: 370.12KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:35] ✅ 通过阈值 HTTP测速: 南京新闻综合, http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-   速度: 575.20KB/s | 数据量: 0.6KB | 总耗时: 0.94s | 阈值: 300KB/s
-[2026-12-28 00:28:35] ✅ HTTPS测速成功: 广东卫视, https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-   速度: 31073.30KB/s | 数据量: 155648.0KB | 总耗时: 5.39s | 证书: 有效
-[2026-12-28 00:28:36] 🚫 未达阈值 HTTP测速: 江夏新闻综合, http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
-   速度: 0.53KB/s | 数据量: 0.3KB | 总耗时: 0.87s | 阈值: 300KB/s
-[2026-12-28 00:28:36] 🚫 未达阈值 HTTP测速: 南宁影视娱乐, http://hls.nntv.cn/nnlive/YSYL_244.m3u8
-   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 3.13s | 阈值: 300KB/s
-[2026-12-28 00:28:36] 🚫 未达阈值 HTTP测速: 嘉兴新闻综合, http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 1.64s | 阈值: 300KB/s
-[2026-12-28 00:28:36] ✅ HTTPS测速成功: 雅安新闻综合, https://play.yunxya.com/channellive/xinwen.m3u8
-   速度: 363.28KB/s | 数据量: 0.4KB | 总耗时: 0.94s | 证书: 有效
-[2026-12-28 00:28:36] 🚫 未达阈值 HTTP测速: 湖南都市, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mzk0NDEyJnV1aWQ9OTRmMDc3Y2EwNzE3NDM2OTk1Y2ZkODgyYmJmYWRkMDcmcz0xNDUwM2E3Mzg1MTM2M2M4OTg4NDU0OWEyZmExMmU3OCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.15s | 阈值: 300KB/s
-[2026-12-28 00:28:37] 🚫 未达阈值 HTTP测速: 湖南娱乐频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mzk0NDIwJnV1aWQ9MWEwNDEyOGRlZTQ0NDNmYjgwOTFiMTlmZWRjNGQ5YjEmcz0zZGFkYWQ4MjlkMGQyZjFmODQyN2I2NzFhM2VhMTFiOCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.97s | 阈值: 300KB/s
-[2026-12-28 00:28:37] 🚫 未达阈值 HTTP测速: 长沙新闻频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mzk0NDYxJnV1aWQ9YWViYjgxZjA2YzIyNGI1ZWJkNDk4NGY4NmFhMzNlM2Umcz02N2U5ZjcxZjFkOGM0MzU3ODU2YTgwZWM2Zjc1NjRhZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:37] ✅ HTTPS测速成功: 河北4K, https://event.pull.hebtv.com:443/live/live101.m3u8
-   速度: 339.84KB/s | 数据量: 0.3KB | 总耗时: 0.74s | 证书: 有效
-[2026-12-28 00:28:37] ✅ HTTPS测速成功: 韩国电影1, https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
-   速度: 636.72KB/s | 数据量: 0.6KB | 总耗时: 0.33s | 证书: 有效
-[2026-12-28 00:28:37] ✅ HTTPS测速成功: 名山综合, https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 3.46s | 证书: 有效
-[2026-12-28 00:28:37] 🚫 未达阈值 HTTP测速: 湖南爱晚, http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODM5NDQwNCZ1dWlkPWMxMWY2YTI0MTg5OTRmZmRiMDUyMDc2ZDc5YTRlNTU0JnM9NDI0M2RiODQ4YjczN2FlYjQ3YTQxYWYyZDBmNWM5ZGYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 1.44s | 阈值: 300KB/s
-[2026-12-28 00:28:38] 🚫 未达阈值 HTTP测速: 嘉峪关综合, http://play.kankanlive.com/live/1720583434627241.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.12s | 阈值: 300KB/s
-[2026-12-28 00:28:38] 🚫 未达阈值 HTTP测速: 白银综合, http://play.kankanlive.com/live/1720408089419110.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.66s | 阈值: 300KB/s
-[2026-12-28 00:28:38] 🚫 未达阈值 HTTP测速: 云霄综合, http://live.zzyxxw.com:85/live/xwzh.m3u8
-   速度: 1.20KB/s | 数据量: 0.2KB | 总耗时: 0.74s | 阈值: 300KB/s
-[2026-12-28 00:28:38] 🚫 未达阈值 HTTP测速: 湖南经视, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Mzk0NDI4JnV1aWQ9OTE2NDE0YmM3ODkwNDE1OGIyMzQ2NzUxNzU2ZWI2YWMmcz0zNzE4OGQyZDVhMDY1NDgxY2U1Y2Y2NDVhNmU1NTU3YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
-   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ 通过阈值 HTTP测速: 福州生活, http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
-   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ HTTPS测速成功: 长子综合, https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
-   速度: 2119.14KB/s | 数据量: 2.1KB | 总耗时: 1.19s | 证书: 无效
-[2026-12-28 00:28:39] ✅ HTTPS测速成功: 荥经综合, https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 1.59s | 证书: 有效
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: 湖南电视剧, http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTgzOTQ0NTMmdXVpZD0xZGFhOGFhY2NkNmM0ZTYwYjViYjRkYjEyOTM4ZjBmMyZzPWZmM2I5YjNlM2M1MDU1MGM2NzY1YWJhZDExYzE2MmQ4JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
-   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 1.17s | 阈值: 300KB/s
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: 辽宁体育, http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
-   速度: 152.34KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: 辽宁影视, http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
-   速度: 161.13KB/s | 数据量: 0.2KB | 总耗时: 0.46s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ HTTPS测速成功: 西峰综合, https://play.kankanlive.com/live/1683944827526991.m3u8
-   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 1.48s | 证书: 有效
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: 辽宁青少, http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
-   速度: 169.92KB/s | 数据量: 0.2KB | 总耗时: 0.46s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ 通过阈值 HTTP测速: HOY78, http://cdn.163189.xyz/live/hoy/stream.m3u8
-   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.17s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ HTTPS测速成功: 天祝综合, https://play.kankanlive.com/live/1656487214793905.m3u8
-   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 0.69s | 证书: 有效
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: TVBS新闻台, http://61.221.215.25:8800/hls/9/index.m3u8
-   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.27s | 阈值: 300KB/s
-[2026-12-28 00:28:39] 🚫 未达阈值 HTTP测速: 三立戏剧, http://61.221.215.25:8800/hls/41/index.m3u8
-   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.27s | 阈值: 300KB/s
-[2026-12-28 00:28:39] ✅ HTTPS测速成功: 张掖新闻综合, https://play.kankanlive.com/live/1720583434627241.m3u8
-   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 0.74s | 证书: 有效
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 八大戏剧台, http://61.221.215.25:8800/hls/39/index.m3u8
-   速度: 184.57KB/s | 数据量: 0.2KB | 总耗时: 0.27s | 阈值: 300KB/s
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 纬来精采, http://61.221.215.25:8800/hls/48/index.m3u8
-   速度: 251.95KB/s | 数据量: 0.3KB | 总耗时: 0.27s | 阈值: 300KB/s
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 铜梁综合, http://183.64.174.171:40123/ch1.m3u8?zzhongqd
-   速度: 0.55KB/s | 数据量: 0.1KB | 总耗时: 0.69s | 阈值: 300KB/s
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 音乐欣赏, http://61.221.215.25:8800/hls/49/index.m3u8
-   速度: 252.93KB/s | 数据量: 0.3KB | 总耗时: 0.27s | 阈值: 300KB/s
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 璧山综合, http://222.179.42.129:8181/hls1.m3u8
-   速度: 0.81KB/s | 数据量: 0.2KB | 总耗时: 1.29s | 阈值: 300KB/s
-[2026-12-28 00:28:40] 🚫 未达阈值 HTTP测速: 韩国EBS少儿, http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-   速度: 122.07KB/s | 数据量: 0.1KB | 总耗时: 0.86s | 阈值: 300KB/s
-[2026-12-28 00:28:40] ✅ HTTPS测速成功: 1988年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8
-   速度: 2615.02KB/s | 数据量: 153.8KB | 总耗时: 0.19s | 证书: 有效
-[2026-12-28 00:28:40] ✅ HTTPS测速成功: 1989年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8
-   速度: 2578.88KB/s | 数据量: 157.5KB | 总耗时: 0.20s | 证书: 有效
-[2026-12-28 00:28:40] ✅ HTTPS测速成功: 1987年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8
-   速度: 2369.97KB/s | 数据量: 149.3KB | 总耗时: 0.20s | 证书: 有效
-[2026-12-28 00:28:40] ✅ HTTPS测速成功: DW, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:40] ✅ HTTPS测速成功: JP1, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: TVB翡翠台, http://cdn5.163189.xyz/163189/jade
+   速度: 72.27KB/s | 数据量: 0.1KB | 总耗时: 0.15s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: TVBS亚洲, http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: TVBS亚洲, http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 民视新闻台, http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 南方卫视, http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 民视新闻台, http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 东森超视, http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 龙华偶像, http://cdn5.163189.xyz/163189/lhox
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: 中天新闻台, https://gh-proxy.com/raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
    速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.11s | 证书: 有效
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: Momo 2, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV05.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:41] ✅ 通过阈值 HTTP测速: NOW NEWS, http://cdn.163189.xyz/163189/now
-   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.08s | 阈值: 300KB/s
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: CBC News, https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
-   速度: 1541.02KB/s | 数据量: 1.5KB | 总耗时: 0.25s | 证书: 有效
-[2026-12-28 00:28:41] ✅ 通过阈值 HTTP测速: Newsmax, http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.25s | 阈值: 300KB/s
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: NU, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.14s | 证书: 有效
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: RT Doc-Русский（俄语纪录）, https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
-   速度: 41783.09KB/s | 数据量: 44.0KB | 总耗时: 0.82s | 证书: 有效
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: Arirang, https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.96s | 证书: 有效
-[2026-12-28 00:28:41] ✅ HTTPS测速成功: Beautiful Life TV, https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-   速度: 135.74KB/s | 数据量: 0.1KB | 总耗时: 0.59s | 证书: 有效
-[2026-12-28 00:28:41] ✅ 通过阈值 HTTP测速: 福州少儿, http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 3.41s | 阈值: 300KB/s
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: Pet Club TV, https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
-   速度: 2929.69KB/s | 数据量: 2.9KB | 总耗时: 0.80s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: Supreme Master TV, https://lbs-us1.suprememastertv.com/720p.m3u8
-   速度: 136.72KB/s | 数据量: 0.1KB | 总耗时: 0.14s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: Taiwan Plus TV, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
-   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: RT Arabic（阿语）, https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
-   速度: 18264.66KB/s | 数据量: 453.6KB | 总耗时: 0.65s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: WionNews, https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-   速度: 1310.55KB/s | 数据量: 1.3KB | 总耗时: 0.27s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: Wild Earth, https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.31s | 证书: 有效
-[2026-12-28 00:28:42] ✅ HTTPS测速成功: RT Balkan （塞尔维亚语）, https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
-   速度: 20207.35KB/s | 数据量: 453.6KB | 总耗时: 0.69s | 证书: 有效
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-1, http://218.104.239.114:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:43] 🚫 未达阈值 HTTP测速: 环球电视, http://utv1.hqtvzb.com:9999/hls/world.m3u8
-   速度: 257.81KB/s | 数据量: 0.3KB | 总耗时: 0.58s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: 美亚C+, http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
-   速度: 328.12KB/s | 数据量: 0.3KB | 总耗时: 0.46s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ HTTPS测速成功: RT Français（法语）, https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-   速度: 18724.12KB/s | 数据量: 453.6KB | 总耗时: 0.64s | 证书: 有效
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-1, http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ HTTPS测速成功: RT Español（西语）, https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
-   速度: 19359.95KB/s | 数据量: 453.6KB | 总耗时: 0.61s | 证书: 有效
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-2, http://218.104.239.114:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-3, http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-2, http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-3, http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-4, http://218.104.239.114:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-4, http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-5, http://218.104.239.114:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:43] 🚫 未达阈值 HTTP测速: CCTV-5+, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv5p.m3u8
-   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.37s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-5, http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:43] ✅ 通过阈值 HTTP测速: CCTV-6, http://218.104.239.114:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-6, http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ HTTPS测速成功: RT DE（德语）, https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
-   速度: 18952.43KB/s | 数据量: 453.6KB | 总耗时: 1.53s | 证书: 有效
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-7, http://218.104.239.114:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-7, http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-8, http://218.104.239.114:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-8, http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:44] 🚫 未达阈值 HTTP测速: 凤凰香港, http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-   速度: 128.87KB/s | 数据量: 1024.0KB | 总耗时: 8.33s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-9, http://218.104.239.114:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-10, http://218.104.239.114:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-10, http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-11, http://124.165.251.82:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-12, http://218.104.239.114:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:44] 🚫 未达阈值 HTTP测速: 凤凰资讯, http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-   速度: 225.27KB/s | 数据量: 2048.0KB | 总耗时: 9.47s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-13, http://218.104.239.114:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-12, http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-14, http://218.104.239.114:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
-[2026-12-28 00:28:44] ✅ 通过阈值 HTTP测速: CCTV-14, http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: CCTV-15, http://218.104.239.114:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] 🚫 未达阈值 HTTP测速: CCTV-17, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv17.m3u8
-   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.37s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: CCTV-9, http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1
-   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 1.05s | 阈值: 300KB/s
-[2026-12-28 00:28:45] 🚫 未达阈值 HTTP测速: CCTV-16, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv16.m3u8
-   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: CCTV-15, http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 天津卫视, http://218.104.239.114:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ HTTPS测速成功: 吉林卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
-   速度: 6437.50KB/s | 数据量: 6.4KB | 总耗时: 0.12s | 证书: 有效
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 河北卫视, http://218.104.239.114:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 辽宁卫视, http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 江苏卫视, http://218.104.239.114:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 东方卫视, http://218.104.239.114:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] 🚫 未达阈值 HTTP测速: CCTV-13, http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1
-   速度: 0.60KB/s | 数据量: 0.4KB | 总耗时: 1.12s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 山东卫视, http://218.104.239.114:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 浙江卫视, http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 湖南卫视, http://218.104.239.114:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 广东卫视, http://218.104.239.114:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 深圳卫视, http://218.104.239.114:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ HTTPS测速成功: 海南卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.13s | 证书: 有效
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 四川卫视, http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:45] ✅ 通过阈值 HTTP测速: 贵州卫视, http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 青海卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506
-   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 0.58s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 新疆卫视, http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
-   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.50s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 广州综合频道, http://cdn5.163189.xyz/163189/gzzh
-   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 广东体育, http://cdn5.163189.xyz/163189/gdty
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 东森超视, http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
+   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 北京体育休闲, http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
+   速度: 192.38KB/s | 数据量: 0.2KB | 总耗时: 0.35s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 龙华戏剧, http://cdn5.163189.xyz/163189/lhxj
    速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 海峡卫视, http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 兵团卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/956923145
-   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 广州新闻频道, http://cdn5.163189.xyz/163189/gzxw
-   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 康巴卫视, http://110.185.237.164:8888/hls/30/index.m3u8
-   速度: 234.38KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 西藏藏语, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-tibetan.m3u8
-   速度: 465.82KB/s | 数据量: 0.5KB | 总耗时: 0.38s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 广东珠江, http://cdn5.163189.xyz/163189/gdzj
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 延边卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/proxy/jlntv-yanbian.m3u8
-   速度: 273.44KB/s | 数据量: 0.3KB | 总耗时: 0.52s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: Now新闻, https://fast.hidns.vip/163189/now
-   速度: 282.23KB/s | 数据量: 0.3KB | 总耗时: 0.04s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: 新闻综合, https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 5.19s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: ViuTV, https://10.fast.hidns.vip/163189/viu/
-   速度: 559.57KB/s | 数据量: 0.6KB | 总耗时: 0.09s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: HOY77, https://fast.hidns.vip/163189/hoy
-   速度: 275.39KB/s | 数据量: 0.3KB | 总耗时: 0.11s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: HOY资讯台, https://fast.hidns.vip/163189/hoy78
-   速度: 287.11KB/s | 数据量: 0.3KB | 总耗时: 0.11s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: ViuTVsix, https://10.fast.hidns.vip/163189/viu6/
-   速度: 434.57KB/s | 数据量: 0.4KB | 总耗时: 0.14s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: 天映频道, https://10.fast.hidns.vip/163189/typd/
-   速度: 48.83KB/s | 数据量: 0.0KB | 总耗时: 0.16s | 证书: 有效
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 湖北卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472496
-   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 1.44s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: 天映经典, https://10.fast.hidns.vip/163189/ccm/
-   速度: 47.85KB/s | 数据量: 0.0KB | 总耗时: 0.18s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: RTHK31, https://fast.hidns.vip/163189/rthk31
-   速度: 299.80KB/s | 数据量: 0.3KB | 总耗时: 0.08s | 证书: 有效
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 龙华日韩, http://cdn5.163189.xyz/163189/lhrh
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.09s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: RTHK32, https://fast.hidns.vip/163189/rthk32
-   速度: 299.80KB/s | 数据量: 0.3KB | 总耗时: 0.09s | 证书: 有效
-[2026-12-28 00:28:46] 🚫 未达阈值 HTTP测速: 龙华卡通, http://cdn5.163189.xyz/163189/lhkt
-   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.13s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: 红牛REDBULL TV, https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
-   速度: 0.00KB/s | 数据量: 0.0KB | 总耗时: 0.19s | 证书: 有效
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 香港卫视, http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-   速度: 2268.55KB/s | 数据量: 2.3KB | 总耗时: 0.62s | 阈值: 300KB/s
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: Love Nature, https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
-   速度: 987.30KB/s | 数据量: 1.0KB | 总耗时: 0.13s | 证书: 有效
-[2026-12-28 00:28:46] ✅ HTTPS测速成功: Love Nature, https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
-   速度: 420.90KB/s | 数据量: 0.4KB | 总耗时: 0.20s | 证书: 有效
-[2026-12-28 00:28:46] ✅ 通过阈值 HTTP测速: 西藏卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-satellite.m3u8
-   速度: 465.82KB/s | 数据量: 0.5KB | 总耗时: 1.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV1, http://122.136.195.178:8085/hls/1/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV2, http://122.136.195.178:8085/hls/2/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV3, http://122.136.195.178:8085/hls/3/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV4, http://122.136.195.178:8085/hls/4/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV5+, http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.30s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV5, http://122.136.195.178:8085/hls/5/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV6, http://122.136.195.178:8085/hls/6/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV7, http://122.136.195.178:8085/hls/7/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV7, http://121.57.88.206:898/hls/7/index.m3u8
-   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.47s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV8, http://122.136.195.178:8085/hls/8/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV9, http://122.136.195.178:8085/hls/9/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV10, http://122.136.195.178:8085/hls/10/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV11, http://122.136.195.178:8085/hls/11/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV12, http://122.136.195.178:8085/hls/12/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV13, http://122.136.195.178:8085/hls/13/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:47] ✅ 通过阈值 HTTP测速: CCTV13, http://180.173.74.68:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV14, http://122.136.195.178:8085/hls/14/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV15, http://59.172.112.202:8000/hls/15/index.m3u8
-   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV15, http://122.136.195.178:8085/hls/15/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV16, http://122.136.195.178:8085/hls/16/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:47] ✅ 通过阈值 HTTP测速: CCTV17, http://180.173.74.68:85/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 433.59KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
-[2026-12-28 00:28:47] 🚫 未达阈值 HTTP测速: CCTV17, http://122.136.195.178:8085/hls/17/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 湖南卫视, https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-   速度: 2366.92KB/s | 数据量: 106.5KB | 总耗时: 0.43s | 证书: 有效
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: 北京卫视, http://59.172.112.202:8000/hls/22/index.m3u8
-   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 湖南卫视, http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.51s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 鳳凰中文, http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-   速度: 899.88KB/s | 数据量: 286.4KB | 总耗时: 2.10s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 北京卫视, http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.47s | 阈值: 300KB/s
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: 东南卫视, http://27.129.145.110:4433/hls/27/index.m3u8
-   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 东南卫视, http://61.136.172.236:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 龙华洋片, http://cdn5.163189.xyz/163189/lhyp
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 南方卫视, http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: 纬来育乐台, https://live.catvod.com/live.php?id=videolandyule
+   速度: 4917.97KB/s | 数据量: 4.9KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 龙华电影, http://cdn5.163189.xyz/163189/lhdy
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 龙华经典, http://cdn5.163189.xyz/163189/lhjd
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 台视, http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] 🚫 未达阈值 HTTP测速: 台视新闻台, http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: CNA, https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+   速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 中视, http://37.27.111.214:8080/live/7/hls.m3u8
+   速度: 324.22KB/s | 数据量: 0.3KB | 总耗时: 0.33s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: China Travel, https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+   速度: 613.28KB/s | 数据量: 0.6KB | 总耗时: 0.18s | 证书: 有效
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 靖天戏剧台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
+   速度: 576.17KB/s | 数据量: 0.6KB | 总耗时: 0.39s | 阈值: 300KB/s
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: France 24 English, https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+   速度: 821.29KB/s | 数据量: 0.8KB | 总耗时: 0.29s | 证书: 有效
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: 香港卫视, https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+   速度: 317.38KB/s | 数据量: 0.3KB | 总耗时: 0.43s | 证书: 有效
+[2026-12-28 09:28:44] ✅ HTTPS测速成功: France 24 Français, https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+   速度: 929.69KB/s | 数据量: 0.9KB | 总耗时: 0.38s | 证书: 有效
+[2026-12-28 09:28:44] ✅ 通过阈值 HTTP测速: 大立电视台, http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+   速度: 808.59KB/s | 数据量: 0.8KB | 总耗时: 0.64s | 阈值: 300KB/s
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: CGTN Documentary, https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+   速度: 424.80KB/s | 数据量: 0.4KB | 总耗时: 0.53s | 证书: 有效
+[2026-12-28 09:28:45] ✅ 通过阈值 HTTP测速: 云南卫视, http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
+   速度: 1583.01KB/s | 数据量: 1.6KB | 总耗时: 0.60s | 阈值: 300KB/s
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: 香港卫视, https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
+   速度: 434.57KB/s | 数据量: 0.4KB | 总耗时: 0.83s | 证书: 有效
+[2026-12-28 09:28:45] 🚫 未达阈值 HTTP测速: 人间卫视, http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+   速度: 3.62KB/s | 数据量: 0.6KB | 总耗时: 0.49s | 阈值: 300KB/s
+[2026-12-28 09:28:45] ✅ 通过阈值 HTTP测速: 东南卫视, http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 0.93s | 阈值: 300KB/s
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: 耀才财经, https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
+   速度: 146.48KB/s | 数据量: 0.1KB | 总耗时: 1.08s | 证书: 无效
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: 熊猫直播, https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8
+   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 0.55s | 证书: 有效
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: 东森财经新闻, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:45] ✅ 通过阈值 HTTP测速: 河南卫视, http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=7ded48f327770de31e917693fa818999&wsTime=1798427191&wsSession=dd38bbdd272c0a95a7abed74-179841279248737&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675
+   速度: 788.09KB/s | 数据量: 0.8KB | 总耗时: 0.34s | 阈值: 300KB/s
+[2026-12-28 09:28:45] ✅ HTTPS测速成功: 格尔木新闻综合, https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
+   速度: 349.61KB/s | 数据量: 0.3KB | 总耗时: 0.82s | 证书: 有效
+[2026-12-28 09:28:46] ✅ HTTPS测速成功: CGTN记录, https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+   速度: 402.34KB/s | 数据量: 0.4KB | 总耗时: 1.03s | 证书: 有效
+[2026-12-28 09:28:46] ✅ 通过阈值 HTTP测速: 重庆卫视, http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612280705/app_2/_definst_/ls_2.stream/chunklist.m3u8
+   速度: 1134.77KB/s | 数据量: 1.1KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:46] ✅ HTTPS测速成功: CCTV-6 电影频道, https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8
+   速度: 360.35KB/s | 数据量: 0.4KB | 总耗时: 1.52s | 证书: 有效
+[2026-12-28 09:28:46] 🚫 未达阈值 HTTP测速: 乐至综合, http://175.155.106.72:89/live1/live1.m3u8?zsicd
+   速度: 254.88KB/s | 数据量: 0.3KB | 总耗时: 0.50s | 阈值: 300KB/s
+[2026-12-28 09:28:46] ✅ HTTPS测速成功: 德化电视台, https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+   速度: 476.56KB/s | 数据量: 0.5KB | 总耗时: 1.26s | 证书: 有效
+[2026-12-28 09:28:46] 🚫 未达阈值 HTTP测速: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.12s | 阈值: 300KB/s
+[2026-12-28 09:28:46] 🚫 未达阈值 HTTP测速: 叙州新闻综合, http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8?zsicd
+   速度: 259.77KB/s | 数据量: 0.3KB | 总耗时: 1.00s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 广安公共, http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
+   速度: 1.16KB/s | 数据量: 0.3KB | 总耗时: 0.93s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 汶川新闻综合, http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01
+   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 0.98s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 青川综合, http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 0.67s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 井研综合, http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 1.67s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 金鹰卡通, http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODQ0MTI0NSZ1dWlkPWNjOGIwOTNmNWZlNDQ4NDc5ZjkwMDIzMjhjMWNhMjNiJnM9N2RjMTlmZTFmZjhjMzQwNTlmYzk2MzcxYTdmOGRkM2QmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 1.93s | 阈值: 300KB/s
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 津南一套, http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.86s | 阈值: 300KB/s
+[2026-12-28 09:28:47] ✅ HTTPS测速成功: 广西国际, https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
+   速度: 179.69KB/s | 数据量: 0.2KB | 总耗时: 0.32s | 证书: 有效
+[2026-12-28 09:28:47] 🚫 未达阈值 HTTP测速: 固镇新闻, http://www.guzhenm.com:7001/hls/hd-live.m3u8
+   速度: 181.64KB/s | 数据量: 0.2KB | 总耗时: 0.66s | 阈值: 300KB/s
+[2026-12-28 09:28:47] ✅ HTTPS测速成功: 荥经综合, https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.55s | 证书: 有效
+[2026-12-28 09:28:48] ✅ 通过阈值 HTTP测速: 广东体育, http://cdn2.163189.xyz/live/gdty/stream.m3u8
+   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.23s | 阈值: 300KB/s
+[2026-12-28 09:28:48] ✅ 通过阈值 HTTP测速: 广东珠江, http://cdn2.163189.xyz/live/gdzj/stream.m3u8
+   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.14s | 阈值: 300KB/s
+[2026-12-28 09:28:48] 🚫 未达阈值 HTTP测速: 湖南国际频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjUzJnV1aWQ9ZTRmYjM3NDU1ZDM1NGZlYzgwZTEyZTI3ZTU2ZWE3Mjkmcz0yZmIwM2Q4ZTMzMTQwN2M4YWQyNWZkMWY4ZTk0YTg2MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.72s | 阈值: 300KB/s
+[2026-12-28 09:28:48] ✅ HTTPS测速成功: 雅安新闻综合, https://play.yunxya.com/channellive/xinwen.m3u8
+   速度: 363.28KB/s | 数据量: 0.4KB | 总耗时: 0.82s | 证书: 有效
+[2026-12-28 09:28:48] ✅ HTTPS测速成功: RT News（英语国际）, https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+   速度: 19214.67KB/s | 数据量: 453.6KB | 总耗时: 0.61s | 证书: 有效
+[2026-12-28 09:28:48] 🚫 未达阈值 HTTP测速: 南宁都市生活, http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
+   速度: 272.46KB/s | 数据量: 0.3KB | 总耗时: 0.60s | 阈值: 300KB/s
+[2026-12-28 09:28:48] ✅ 通过阈值 HTTP测速: 象山综合, http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+   速度: 1006.84KB/s | 数据量: 1.0KB | 总耗时: 0.71s | 阈值: 300KB/s
+[2026-12-28 09:28:48] 🚫 未达阈值 HTTP测速: 来宾综合, http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
+   速度: 0.69KB/s | 数据量: 0.1KB | 总耗时: 0.82s | 阈值: 300KB/s
+[2026-12-28 09:28:49] ✅ 通过阈值 HTTP测速: 新沂生活, http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
+   速度: 370.12KB/s | 数据量: 0.4KB | 总耗时: 0.51s | 阈值: 300KB/s
+[2026-12-28 09:28:49] ✅ 通过阈值 HTTP测速: 新沂新闻, http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
+   速度: 370.12KB/s | 数据量: 0.4KB | 总耗时: 0.63s | 阈值: 300KB/s
+[2026-12-28 09:28:49] 🚫 未达阈值 HTTP测速: 南宁影视娱乐, http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 1.49s | 阈值: 300KB/s
+[2026-12-28 09:28:49] 🚫 未达阈值 HTTP测速: 江夏新闻综合, http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+   速度: 1.37KB/s | 数据量: 0.3KB | 总耗时: 0.56s | 阈值: 300KB/s
+[2026-12-28 09:28:49] ✅ 通过阈值 HTTP测速: 南京新闻综合, http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+   速度: 575.20KB/s | 数据量: 0.6KB | 总耗时: 1.47s | 阈值: 300KB/s
+[2026-12-28 09:28:49] ✅ 通过阈值 HTTP测速: 南京教科, http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+   速度: 575.20KB/s | 数据量: 0.6KB | 总耗时: 1.55s | 阈值: 300KB/s
+[2026-12-28 09:28:50] ✅ 通过阈值 HTTP测速: 嘉兴新闻综合, http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 1.20s | 阈值: 300KB/s
+[2026-12-28 09:28:50] 🚫 未达阈值 HTTP测速: 湖南爱晚, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjA0JnV1aWQ9YWUyNDNmYmQ2OWM3NDhkMDhiMTcyMThmZTM5MWZjZWQmcz01YmU2NzZhYjRhMTg3ZWI0NTQ0MzgyYmRjYzkwNGM5YyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.50s | 阈值: 300KB/s
+[2026-12-28 09:28:50] 🚫 未达阈值 HTTP测速: 湖南娱乐频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjIxJnV1aWQ9ZGNhZjM2M2YzYjgwNDYyYWJjMGM1ZDBmNTE4NjA1NmQmcz01MjBjYjg3ZTk3ZmJhZDM1YjE4NWU0ZGNhMDFlMjgwMiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.66s | 阈值: 300KB/s
+[2026-12-28 09:28:50] 🚫 未达阈值 HTTP测速: 湖南都市, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjEzJnV1aWQ9MThkMmZiZDgyZWUwNGFhMGI3MTBmYmJlMDRiNWFjZTEmcz01M2ZmMDllMWEzMzhkMjJhZWNlN2U5NDIxMzJmNjIyNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.46s | 阈值: 300KB/s
+[2026-12-28 09:28:50] ✅ HTTPS测速成功: 名山综合, https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 3.67s | 证书: 有效
+[2026-12-28 09:28:50] 🚫 未达阈值 HTTP测速: 长沙新闻频道, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjcwJnV1aWQ9YTlkZWNjMTMwZjAwNGY1MWJiZjQyNWJhZDIxYmY5Njcmcz00OTNkYzVkMmI5NGRmZmEwZTYzYzg4MjU2OTFiOTI2OCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:50] ✅ HTTPS测速成功: 韩国电影1, https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+   速度: 636.72KB/s | 数据量: 0.6KB | 总耗时: 0.26s | 证书: 有效
+[2026-12-28 09:28:51] ✅ HTTPS测速成功: 河北4K, https://event.pull.hebtv.com:443/live/live101.m3u8
+   速度: 339.84KB/s | 数据量: 0.3KB | 总耗时: 0.52s | 证书: 有效
+[2026-12-28 09:28:51] ✅ HTTPS测速成功: 广东卫视, https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+   速度: 22456.06KB/s | 数据量: 112640.0KB | 总耗时: 5.35s | 证书: 有效
+[2026-12-28 09:28:51] 🚫 未达阈值 HTTP测速: 白银综合, http://play.kankanlive.com/live/1720408089419110.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.76s | 阈值: 300KB/s
+[2026-12-28 09:28:51] 🚫 未达阈值 HTTP测速: 嘉峪关综合, http://play.kankanlive.com/live/1720583434627241.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.12s | 阈值: 300KB/s
+[2026-12-28 09:28:52] 🚫 未达阈值 HTTP测速: 湖南经视, http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NDQxMjI5JnV1aWQ9ZDdlOTZjNzA0Nzg2NGExNjkwNGQ5NWRjYTEwZDUwOGEmcz1lZjIwZGQ5MzJhZDU5NjFmZDQxNjNlZTEzOTFiOThiOCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:52] ✅ HTTPS测速成功: 张掖新闻综合, https://play.kankanlive.com/live/1720583434627241.m3u8
+   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 0.64s | 证书: 有效
+[2026-12-28 09:28:52] ✅ HTTPS测速成功: 天祝综合, https://play.kankanlive.com/live/1656487214793905.m3u8
+   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 0.64s | 证书: 有效
+[2026-12-28 09:28:52] ✅ HTTPS测速成功: 西峰综合, https://play.kankanlive.com/live/1683944827526991.m3u8
+   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 0.63s | 证书: 有效
+[2026-12-28 09:28:52] 🚫 未达阈值 HTTP测速: 湖南电视剧, http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTg0NDEyNjEmdXVpZD00MWYwZjJmOTQyZWM0ZWQ0OTc5MzBlOGE0MTUwN2Y1ZCZzPTY3NjNjOGYwYzc0NDNlMTU2NzIxMzM1OGRmODM5ZTk1JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.83s | 阈值: 300KB/s
+[2026-12-28 09:28:52] ✅ 通过阈值 HTTP测速: 福州少儿, http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 0.53s | 阈值: 300KB/s
+[2026-12-28 09:28:52] 🚫 未达阈值 HTTP测速: 辽宁影视, http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
+   速度: 161.13KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:52] 🚫 未达阈值 HTTP测速: 辽宁体育, http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
+   速度: 152.34KB/s | 数据量: 0.2KB | 总耗时: 0.47s | 阈值: 300KB/s
+[2026-12-28 09:28:52] ✅ 通过阈值 HTTP测速: HOY78, http://cdn.163189.xyz/live/hoy/stream.m3u8
+   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.09s | 阈值: 300KB/s
+[2026-12-28 09:28:52] 🚫 未达阈值 HTTP测速: 辽宁青少, http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
+   速度: 169.92KB/s | 数据量: 0.2KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ HTTPS测速成功: 云霄综合, https://live.zzyxxw.com:2443/live/xwzh.m3u8
+   速度: 238.28KB/s | 数据量: 0.2KB | 总耗时: 0.80s | 证书: 有效
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: TVBS新闻台, http://61.221.215.25:8800/hls/9/index.m3u8
+   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.32s | 阈值: 300KB/s
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 三立戏剧, http://61.221.215.25:8800/hls/41/index.m3u8
+   速度: 250.98KB/s | 数据量: 0.3KB | 总耗时: 0.34s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ HTTPS测速成功: 华视HD, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 璧山综合, http://222.179.42.129:8181/hls1.m3u8
+   速度: 0.79KB/s | 数据量: 0.2KB | 总耗时: 0.63s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ 通过阈值 HTTP测速: 台视新闻, http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ HTTPS测速成功: 寰宇新闻台, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:53] ✅ HTTPS测速成功: 民视新闻HD, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.05s | 证书: 有效
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 铜梁综合, http://183.64.174.171:40123/ch1.m3u8?zzhongqd
+   速度: 0.61KB/s | 数据量: 0.1KB | 总耗时: 0.63s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ HTTPS测速成功: 中视新闻, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.08s | 证书: 有效
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 八大戏剧台, http://61.221.215.25:8800/hls/39/index.m3u8
+   速度: 184.57KB/s | 数据量: 0.2KB | 总耗时: 0.32s | 阈值: 300KB/s
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 纬来精采, http://61.221.215.25:8800/hls/48/index.m3u8
+   速度: 251.95KB/s | 数据量: 0.3KB | 总耗时: 0.32s | 阈值: 300KB/s
+[2026-12-28 09:28:53] ✅ 通过阈值 HTTP测速: 福州生活, http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+   速度: 499.02KB/s | 数据量: 0.5KB | 总耗时: 1.33s | 阈值: 300KB/s
+[2026-12-28 09:28:53] 🚫 未达阈值 HTTP测速: 韩国EBS少儿, http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+   速度: 122.07KB/s | 数据量: 0.1KB | 总耗时: 0.56s | 阈值: 300KB/s
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: 1987年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8
+   速度: 976.42KB/s | 数据量: 149.3KB | 总耗时: 0.49s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: 1988年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8
+   速度: 948.55KB/s | 数据量: 153.8KB | 总耗时: 0.50s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: 1989年春晚, https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8
+   速度: 934.95KB/s | 数据量: 157.5KB | 总耗时: 0.51s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: 长子综合, https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
+   速度: 2119.14KB/s | 数据量: 2.1KB | 总耗时: 1.45s | 证书: 无效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: Arirang, https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.20s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: CTi News, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: CBC News, https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
+   速度: 1541.02KB/s | 数据量: 1.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: DW, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: ET Mall 60, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV18.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: Genius Go Go Go, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV26.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: JP1, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: KPop, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8
+   速度: 51.76KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: Momo 1, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV04.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: Momo 2, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV05.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:54] ✅ 通过阈值 HTTP测速: NOW NEWS, http://cdn.163189.xyz/163189/now
+   速度: 3429.69KB/s | 数据量: 3.4KB | 总耗时: 0.08s | 阈值: 300KB/s
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: NU, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:54] ✅ 通过阈值 HTTP测速: Newsmax, http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.10s | 阈值: 300KB/s
+[2026-12-28 09:28:54] ✅ HTTPS测速成功: NU2, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV14.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: RT Doc-Русский（俄语纪录）, https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+   速度: 44021.48KB/s | 数据量: 44.0KB | 总耗时: 0.85s | 证书: 有效
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: Pet Club TV, https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+   速度: 2929.69KB/s | 数据量: 2.9KB | 总耗时: 0.57s | 证书: 有效
+[2026-12-28 09:28:55] 🚫 未达阈值 HTTP测速: 凤凰香港, http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+   速度: 193.77KB/s | 数据量: 1024.0KB | 总耗时: 5.73s | 阈值: 300KB/s
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: Beautiful Life TV, https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+   速度: 134.77KB/s | 数据量: 0.1KB | 总耗时: 0.68s | 证书: 有效
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: 2025年春晚 4K, https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8
+   速度: 1783.30KB/s | 数据量: 225.4KB | 总耗时: 0.23s | 证书: 有效
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: Supreme Master TV, https://lbs-us1.suprememastertv.com/720p.m3u8
+   速度: 136.72KB/s | 数据量: 0.1KB | 总耗时: 0.07s | 证书: 有效
+[2026-12-28 09:28:55] ✅ HTTPS测速成功: Taiwan Plus TV, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:55] 🚫 未达阈值 HTTP测速: 凤凰资讯, http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+   速度: 169.41KB/s | 数据量: 1024.0KB | 总耗时: 6.46s | 阈值: 300KB/s
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: Wild Earth, https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.26s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: 信大, https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8
+   速度: 62.50KB/s | 数据量: 0.1KB | 总耗时: 0.04s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: RT Arabic（阿语）, https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+   速度: 19124.27KB/s | 数据量: 453.6KB | 总耗时: 0.62s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: RT Balkan （塞尔维亚语）, https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
+   速度: 18281.33KB/s | 数据量: 453.6KB | 总耗时: 0.62s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: 港台电视31, https://cdn5.163189.xyz/live/rthk31/stream.m3u8
+   速度: 293.95KB/s | 数据量: 0.3KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: 港台电视32, https://cdn5.163189.xyz/live/rthk32/stream.m3u8
+   速度: 293.95KB/s | 数据量: 0.3KB | 总耗时: 0.14s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: RT Español（西语）, https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
+   速度: 19138.51KB/s | 数据量: 453.6KB | 总耗时: 0.62s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: WionNews, https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+   速度: 1171.88KB/s | 数据量: 1.2KB | 总耗时: 0.74s | 证书: 有效
+[2026-12-28 09:28:56] ✅ 通过阈值 HTTP测速: 美亚C+, http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+   速度: 328.12KB/s | 数据量: 0.3KB | 总耗时: 0.37s | 阈值: 300KB/s
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: 春晚2025, https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
+   速度: 1175.15KB/s | 数据量: 105.1KB | 总耗时: 0.29s | 证书: 有效
+[2026-12-28 09:28:56] ✅ 通过阈值 HTTP测速: CCTV-1, http://218.104.239.114:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:28:56] 🚫 未达阈值 HTTP测速: 环球电视, http://utv1.hqtvzb.com:9999/hls/world.m3u8
+   速度: 257.81KB/s | 数据量: 0.3KB | 总耗时: 0.58s | 阈值: 300KB/s
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: RT DE（德语）, https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
+   速度: 18809.83KB/s | 数据量: 453.6KB | 总耗时: 0.62s | 证书: 有效
+[2026-12-28 09:28:56] ✅ HTTPS测速成功: RT Français（法语）, https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
+   速度: 19240.12KB/s | 数据量: 453.6KB | 总耗时: 0.63s | 证书: 有效
+[2026-12-28 09:28:56] ✅ 通过阈值 HTTP测速: CCTV-2, http://218.104.239.114:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:56] ✅ 通过阈值 HTTP测速: CCTV-2, http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:56] ✅ 通过阈值 HTTP测速: CCTV-3, http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-1, http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.50s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-3, http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.46s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-4, http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-4, http://218.104.239.114:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.47s | 阈值: 300KB/s
+[2026-12-28 09:28:57] 🚫 未达阈值 HTTP测速: CCTV-5+, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv5p.m3u8
+   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-5, http://218.104.239.114:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-6, http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-6, http://218.104.239.114:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-5, http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:57] 🚫 未达阈值 HTTP测速: 凤凰中文, http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+   速度: 128.16KB/s | 数据量: 1024.0KB | 总耗时: 8.41s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-7, http://218.104.239.114:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-7, http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-8, http://218.104.239.114:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-8, http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-9, http://218.104.239.114:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ HTTPS测速成功: 新闻综合, https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 3.73s | 证书: 有效
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-10, http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-9, http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-10, http://218.104.239.114:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.46s | 阈值: 300KB/s
+[2026-12-28 09:28:57] ✅ 通过阈值 HTTP测速: CCTV-11, http://124.165.251.82:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-12, http://218.104.239.114:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-12, http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-13, http://218.104.239.114:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.51s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-14, http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-13, http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-14, http://218.104.239.114:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:28:58] 🚫 未达阈值 HTTP测速: CCTV-16, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv16.m3u8
+   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.37s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-15, http://124.165.251.82:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:58] 🚫 未达阈值 HTTP测速: CCTV-17, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/ysp-cctv17.m3u8
+   速度: 117.19KB/s | 数据量: 0.1KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: CCTV-15, http://218.104.239.114:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.52s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ HTTPS测速成功: 吉林卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
+   速度: 6476.56KB/s | 数据量: 6.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 河北卫视, http://218.104.239.114:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 天津卫视, http://218.104.239.114:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.52s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 辽宁卫视, http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ HTTPS测速成功: 海南卫视, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
+   速度: 6479.49KB/s | 数据量: 6.5KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 东方卫视, http://218.104.239.114:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: RTHK 32, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
-   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.13s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: RTHK 31, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
-   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.20s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 寰宇新聞台, https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
-   速度: 564.45KB/s | 数据量: 0.6KB | 总耗时: 0.06s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: Love Nature, https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
-   速度: 453.12KB/s | 数据量: 0.5KB | 总耗时: 0.21s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 澳门资讯, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708901.m3u8
-   速度: 6587.89KB/s | 数据量: 6.6KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 澳视澳门, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708913.m3u8
-   速度: 6585.94KB/s | 数据量: 6.6KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: HBO, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
-   速度: 6586.91KB/s | 数据量: 6.6KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: 广安公共, http://live1.gatv.com.cn:85/live/GGPD.m3u8
-   速度: 1.11KB/s | 数据量: 0.2KB | 总耗时: 0.66s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 4K60PSDR-H264-AAC测试, https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
-   速度: 1354.49KB/s | 数据量: 1.4KB | 总耗时: 0.03s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 4K60PHLG-HEVC-EAC3测试, https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
-   速度: 1354.49KB/s | 数据量: 1.4KB | 总耗时: 0.03s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 澳视澳门, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708914.m3u8
-   速度: 6586.91KB/s | 数据量: 6.6KB | 总耗时: 0.16s | 证书: 有效
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: HBO, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
-   速度: 6456.05KB/s | 数据量: 6.5KB | 总耗时: 0.16s | 证书: 有效
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 亚洲新闻台, http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 浙江卫视, http://218.104.239.114:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 山东卫视, http://218.104.239.114:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 江苏卫视, http://218.104.239.114:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.52s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 湖南卫视, http://218.104.239.114:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 广东卫视, http://218.104.239.114:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 湖北卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472496
+   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 0.52s | 阈值: 300KB/s
+[2026-12-28 09:28:58] ✅ 通过阈值 HTTP测速: 深圳卫视, http://218.104.239.114:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 四川卫视, http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.51s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 贵州卫视, http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 青海卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506
+   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 广州综合频道, http://cdn5.163189.xyz/163189/gzzh
+   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 广州新闻频道, http://cdn5.163189.xyz/163189/gzxw
+   速度: 74.22KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 西藏卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-satellite.m3u8
+   速度: 465.82KB/s | 数据量: 0.5KB | 总耗时: 0.47s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 广东体育, http://cdn5.163189.xyz/163189/gdty
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 兵团卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/956923145
+   速度: 7309.57KB/s | 数据量: 7.3KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 海峡卫视, http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 广东珠江, http://cdn5.163189.xyz/163189/gdzj
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.13s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 康巴卫视, http://110.185.237.164:8888/hls/30/index.m3u8
+   速度: 234.38KB/s | 数据量: 0.2KB | 总耗时: 0.42s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 新疆卫视, http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.55s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 西藏藏语, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-tibetan.m3u8
+   速度: 465.82KB/s | 数据量: 0.5KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: Now新闻, https://fast.hidns.vip/163189/now
+   速度: 282.23KB/s | 数据量: 0.3KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: HOY77, https://fast.hidns.vip/163189/hoy
+   速度: 275.39KB/s | 数据量: 0.3KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 延边卫视, http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/proxy/jlntv-yanbian.m3u8
+   速度: 252.93KB/s | 数据量: 0.3KB | 总耗时: 0.59s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: ViuTVsix, https://10.fast.hidns.vip/163189/viu6/
+   速度: 434.57KB/s | 数据量: 0.4KB | 总耗时: 0.15s | 证书: 有效
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 龙华卡通, http://cdn5.163189.xyz/163189/lhkt
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.02s | 阈值: 300KB/s
+[2026-12-28 09:28:59] 🚫 未达阈值 HTTP测速: 龙华日韩, http://cdn5.163189.xyz/163189/lhrh
+   速度: 78.12KB/s | 数据量: 0.1KB | 总耗时: 0.03s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: HOY资讯台, https://fast.hidns.vip/163189/hoy78
+   速度: 287.11KB/s | 数据量: 0.3KB | 总耗时: 0.13s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: 天映经典, https://10.fast.hidns.vip/163189/ccm/
+   速度: 47.85KB/s | 数据量: 0.0KB | 总耗时: 0.21s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: RTHK31, https://fast.hidns.vip/163189/rthk31
+   速度: 299.80KB/s | 数据量: 0.3KB | 总耗时: 0.12s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: 天映频道, https://10.fast.hidns.vip/163189/typd/
+   速度: 48.83KB/s | 数据量: 0.0KB | 总耗时: 0.23s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: RTHK32, https://fast.hidns.vip/163189/rthk32
+   速度: 31.71KB/s | 数据量: 0.3KB | 总耗时: 0.14s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: Love Nature, https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
+   速度: 830.08KB/s | 数据量: 0.8KB | 总耗时: 0.14s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: ViuTV, https://10.fast.hidns.vip/163189/viu/
+   速度: 559.57KB/s | 数据量: 0.6KB | 总耗时: 0.37s | 证书: 有效
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: 香港卫视, http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+   速度: 2268.55KB/s | 数据量: 2.3KB | 总耗时: 0.52s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: Love Nature, https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
+   速度: 991.21KB/s | 数据量: 1.0KB | 总耗时: 0.17s | 证书: 有效
+[2026-12-28 09:28:59] ✅ HTTPS测速成功: 红牛REDBULL TV, https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+   速度: 0.00KB/s | 数据量: 0.0KB | 总耗时: 0.24s | 证书: 有效
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: CCTV1, http://61.143.43.2:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.35s | 阈值: 300KB/s
+[2026-12-28 09:28:59] ✅ 通过阈值 HTTP测速: CCTV1, http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:00] ✅ 通过阈值 HTTP测速: CCTV2, http://49.70.189.165:60001/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV1, http://122.136.195.178:8085/hls/1/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.54s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV2, http://122.136.195.178:8085/hls/2/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:00] ✅ 通过阈值 HTTP测速: CCTV3, http://61.143.43.2:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV3, http://122.136.195.178:8085/hls/3/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV4, http://122.136.195.178:8085/hls/4/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:00] ✅ 通过阈值 HTTP测速: CCTV5, http://61.143.43.2:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV5, http://122.136.195.178:8085/hls/5/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.53s | 阈值: 300KB/s
+[2026-12-28 09:29:00] 🚫 未达阈值 HTTP测速: CCTV5+, http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:01] 🚫 未达阈值 HTTP测速: CCTV6, http://122.136.195.178:8085/hls/6/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:29:01] ✅ 通过阈值 HTTP测速: 鳳凰中文, http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+   速度: 1375.24KB/s | 数据量: 801.9KB | 总耗时: 2.66s | 阈值: 300KB/s
+[2026-12-28 09:29:02] ✅ 通过阈值 HTTP测速: CCTV6, http://61.143.43.2:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.39s | 阈值: 300KB/s
+[2026-12-28 09:29:02] 🚫 未达阈值 HTTP测速: CCTV7, http://122.136.195.178:8085/hls/7/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:29:04] 🚫 未达阈值 HTTP测速: CCTV7, http://121.57.88.206:898/hls/7/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 1.64s | 阈值: 300KB/s
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV1, http://116.52.173.152:1234/608807420
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv1hd265/51/20191230/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261228090511&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=116.52.173.152&SecurityKey=20261228090511&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fca2b88bb1d4705e154d040fea2df5ff&ddCalcu=fffcv5aaf2ydba28a8ebfb014d04d740551e&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV2, http://116.52.173.152:1234/631780532
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv2hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261228091643&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=116.52.173.152&SecurityKey=20261228091643&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=48b4e7e72a3f23ec117fe6666e485c8f&ddCalcu=f488vcba54z8ea47ee67626a63eff2731e1c&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV3, http://116.52.173.152:1234/624878271
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /wd_r2/2018/ocn/cctv3hd/2000/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261228090538&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=116.52.173.152&SecurityKey=20261228090538&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4b1fd940577c6e17fc3cac950e3ad78f&ddCalcu=f48bv71adfaada39e4005597c7acc63ec1f7&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV4美洲, http://116.52.173.152:1234/608807416
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv4meihd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261228091952&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=116.52.173.152&SecurityKey=20261228091952&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e95f45cc816fbcca1dfb570723c4aa51&ddCalcu=1e59va5aafy44ac53c2c7801765fbbfcdc1a&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV4, http://116.52.173.152:1234/631780421
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv4hd265/51/20191230/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261228090306&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=116.52.173.152&SecurityKey=20261228090306&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=048a69d9ead870a083b8e7e73136e026&ddCalcu=6024v08aeay66a391d397eea7de887b03a80&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV4欧洲, http://116.52.173.152:1234/608807419
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv4ouhd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261228092457&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=116.52.173.152&SecurityKey=20261228092457&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2fde7078b1e3dacab5cddc1acf87564a&ddCalcu=a24fv6da5ey77a80f7c8ab11ced3ddca5cba&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:09] 🚫 未达阈值 HTTP测速: CCTV8, http://122.136.195.178:8085/hls/8/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.46s | 阈值: 300KB/s
+[2026-12-28 09:29:09] 🚫 未达阈值 HTTP测速: CCTV9, http://122.136.195.178:8085/hls/9/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:09] ❌ HTTP测速失败: CCTV5, http://116.52.173.152:1234/641886683
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv5hd265/51/20191230/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261228090626&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=116.52.173.152&SecurityKey=20261228090626&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=94efacd66f3b0343f4c3aec65d488a19&ddCalcu=9914vaea8fw8aa4cdd5666cfe3ab30c344f3&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:10] ✅ 通过阈值 HTTP测速: CCTV9, http://49.70.189.165:60001/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 408.20KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:29:10] 🚫 未达阈值 HTTP测速: CCTV10, http://122.136.195.178:8085/hls/10/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.54s | 阈值: 300KB/s
+[2026-12-28 09:29:10] ❌ HTTP测速失败: CCTV5+, http://116.52.173.152:1234/641886773
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261228091813&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=116.52.173.152&SecurityKey=20261228091813&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=be4f74b3466d4b0b10f89c4e631b9242&ddCalcu=2b4ev24a9fxb7a143b63e446c69d84fb001b&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:10] ✅ 通过阈值 HTTP测速: CCTV10, http://49.70.189.165:60001/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:10] 🚫 未达阈值 HTTP测速: CCTV11, http://122.136.195.178:8085/hls/11/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.46s | 阈值: 300KB/s
+[2026-12-28 09:29:10] 🚫 未达阈值 HTTP测速: CCTV12, http://122.136.195.178:8085/hls/12/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:29:10] 🚫 未达阈值 HTTP测速: CCTV13, http://122.136.195.178:8085/hls/13/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s | 阈值: 300KB/s
+[2026-12-28 09:29:11] ✅ 通过阈值 HTTP测速: CCTV13, http://49.70.189.165:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:29:11] ✅ 通过阈值 HTTP测速: CCTV14, http://61.143.43.2:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:29:11] ✅ 通过阈值 HTTP测速: CCTV14, http://49.70.189.165:60001/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:11] 🚫 未达阈值 HTTP测速: CCTV14, http://122.136.195.178:8085/hls/14/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:11] 🚫 未达阈值 HTTP测速: CCTV15, http://122.136.195.178:8085/hls/15/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.45s | 阈值: 300KB/s
+[2026-12-28 09:29:12] ❌ HTTP测速失败: CCTV6, http://116.52.173.152:1234/624878396
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv6hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261228090506&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=116.52.173.152&SecurityKey=20261228090506&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e7e87144ddc8422f224b72553d865d1d&ddCalcu=de17vdea58b67a81d4345d5d2c78b442222f&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:12] ✅ 通过阈值 HTTP测速: CCTV15, http://49.70.189.165:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:12] 🚫 未达阈值 HTTP测速: CCTV16, http://122.136.195.178:8085/hls/16/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.48s | 阈值: 300KB/s
+[2026-12-28 09:29:13] 🚫 未达阈值 HTTP测速: CCTV17, http://121.57.88.206:898/hls/17/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:13] 🚫 未达阈值 HTTP测速: CCTV17, http://122.136.195.178:8085/hls/17/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.48s | 阈值: 300KB/s
+[2026-12-28 09:29:13] ❌ HTTP测速失败: CCTV7, http://116.52.173.152:1234/673168121
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261228090941&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=116.52.173.152&SecurityKey=20261228090941&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a602d8d91925bfbd6b8347881ecf9db6&ddCalcu=6ab6vd0a92dfdac8ed19818972453b8fbb6d&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:18] ❌ HTTP测速失败: CCTV8, http://116.52.173.152:1234/624878356
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv8hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261228085907&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=116.52.173.152&SecurityKey=20261228085907&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=08d2867d0f9ea6c061a4b7d610d20261&ddCalcu=1068v2da02b28ad6071d60df79be4aa61c60&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:19] ❌ HTTP测速失败: CCTV9, http://116.52.173.152:1234/673168140
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261228090233&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=116.52.173.152&SecurityKey=20261228090233&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c644e3a8abec9d62fc789fb93fbf27a6&ddCalcu=6ca6v74a24dfeab3fa389abbfe9c897dc6f2&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:19] ❌ HTTP测速失败: CCTV10, http://116.52.173.152:1234/624878405
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv10hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261228091030&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=116.52.173.152&SecurityKey=20261228091030&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=089e08c6d3234218be44467d3fa7e3ba&ddCalcu=a0b8v39aeey70aa8fc36dd7362434442e1b8&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:19] ❌ HTTP测速失败: CCTV11, http://116.52.173.152:1234/667987558
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv11hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261228090409&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=116.52.173.152&SecurityKey=20261228090409&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=302d0e225f5358e46d8789af565ce704&ddCalcu=4300v72aedzc0a5e6252f5af95837588de64&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:19] ❌ HTTP测速失败: CCTV12, http://116.52.173.152:1234/673168185
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv12hd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261228090919&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=116.52.173.152&SecurityKey=20261228090919&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=62cf55c45b411aa6dac3bd0c7bd11c23&ddCalcu=3622vcca1fd15ad5bc74c50bd4b131caaad6&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:19] ❌ HTTP测速失败: CCTV13, http://116.52.173.152:1234/608807423
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261228090415&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=116.52.173.152&SecurityKey=20261228090415&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e387f2e34fae36787e1766f78995871f&ddCalcu=fe13v78a87y5fa929e8374ff6a6e7316e778&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:20] 🚫 未达阈值 HTTP测速: 湖南卫视, http://222.223.41.27:8888/hls/27/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:20] ✅ HTTPS测速成功: 湖南卫视, https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+   速度: 918.51KB/s | 数据量: 106.5KB | 总耗时: 0.45s | 证书: 有效
+[2026-12-28 09:29:20] ✅ 通过阈值 HTTP测速: 湖南卫视, http://118.193.115.2:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:20] 🚫 未达阈值 HTTP测速: 浙江卫视, http://219.139.230.63:7777/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 129.88KB/s | 数据量: 0.1KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:29:20] 🚫 未达阈值 HTTP测速: 东方卫视, http://222.223.41.27:8888/hls/42/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:29:20] ✅ 通过阈值 HTTP测速: 北京卫视, http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.36s | 阈值: 300KB/s
+[2026-12-28 09:29:21] ❌ HTTP测速失败: CCTV14, http://116.52.173.152:1234/624878440
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cctv14hd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261228091036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=116.52.173.152&SecurityKey=20261228091036&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bcffae81ce34b3f2931df6a51c602661&ddCalcu=1b6cv6fa2fy0aa6ec8115cae63f4db133f92&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:21] 🚫 未达阈值 HTTP测速: 北京卫视, http://59.172.112.202:8000/hls/22/index.m3u8
+   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.41s | 阈值: 300KB/s
+[2026-12-28 09:29:21] 🚫 未达阈值 HTTP测速: 北京卫视, http://222.223.41.27:8888/hls/31/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:21] 🚫 未达阈值 HTTP测速: 江苏卫视, http://222.223.41.27:8888/hls/29/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.43s | 阈值: 300KB/s
+[2026-12-28 09:29:21] ❌ HTTP测速失败: CCTV15, http://116.52.173.152:1234/673168223
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261228091212&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=116.52.173.152&SecurityKey=20261228091212&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f9942073b10a08d0a6c2db0d6d977e33&ddCalcu=3f39ve9a74a72a90d763db01b0da20c86da0&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:21] 🚫 未达阈值 HTTP测速: 安徽卫视, http://222.223.41.27:8888/hls/30/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.39s | 阈值: 300KB/s
+[2026-12-28 09:29:21] 🚫 未达阈值 HTTP测速: 重庆卫视, http://222.223.41.27:8888/hls/43/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.40s | 阈值: 300KB/s
+[2026-12-28 09:29:22] ✅ 通过阈值 HTTP测速: 东南卫视, http://118.193.115.2:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.34s | 阈值: 300KB/s
+[2026-12-28 09:29:23] ❌ HTTP测速失败: CCTV17, http://116.52.173.152:1234/673168256
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/20200324/cctv17hd/51/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261228090705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=116.52.173.152&SecurityKey=20261228090705&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=344a54a1df4a3ec51a929b9d0e5a2795&ddCalcu=5394v74a2aaa5a54ea01dd9fb49a239eac15&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:23] 🚫 未达阈值 HTTP测速: 深圳卫视, http://222.223.41.27:8888/hls/40/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 1.04s | 阈值: 300KB/s
+[2026-12-28 09:29:23] 🚫 未达阈值 HTTP测速: 四川卫视, http://222.223.41.27:8888/hls/37/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 1.46s | 阈值: 300KB/s
+[2026-12-28 09:29:23] ❌ HTTP测速失败: CETV1, http://116.52.173.152:1234/923287154
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261228091424&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=116.52.173.152&SecurityKey=20261228091424&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e34c1ef074f6445bc1c7a9d4202688ce&ddCalcu=eec3v84a8cd61a2e0f2047d49fa674c415cb&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:23] 🚫 未达阈值 HTTP测速: 河北卫视, http://222.223.41.27:8888/hls/16/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.39s | 阈值: 300KB/s
+[2026-12-28 09:29:23] 🚫 未达阈值 HTTP测速: 河南卫视, http://222.223.41.27:8888/hls/36/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.37s | 阈值: 300KB/s
+[2026-12-28 09:29:28] ❌ HTTP测速失败: CETV2, http://116.52.173.152:1234/923287211
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cetv2/51/20240709/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261228091610&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=116.52.173.152&SecurityKey=20261228091610&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=02a9eb6b8454c9a2d24d91ef2076108e&ddCalcu=e082v0aa19a6ea7b062bf8e41594dc492ad2&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:28] ❌ HTTP测速失败: CETV4, http://116.52.173.152:1234/923287339
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/cetv4/51/20240709/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261228091728&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=116.52.173.152&SecurityKey=20261228091728&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=096f011c4e8d871e6470cedd768e9957&ddCalcu=7059v96a9fbe0a81617cd4dee8cd0877416e&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:28] 🚫 未达阈值 HTTP测速: 吉林卫视, http://222.223.41.27:8888/hls/47/index.m3u8
+   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 0.38s | 阈值: 300KB/s
+[2026-12-28 09:29:29] ❌ HTTP测速失败: 发现之旅, http://116.52.173.152:1234/624878970
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261228091307&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=116.52.173.152&SecurityKey=20261228091307&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eec4208e9a747ff0824d8aebac886103&ddCalcu=3e0ev1ca64l82a80c8aeb9eaa784d74f2f80&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:29] ✅ 通过阈值 HTTP测速: 宁夏卫视, http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.35s | 阈值: 300KB/s
+[2026-12-28 09:29:29] ✅ 通过阈值 HTTP测速: 新疆卫视, http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.35s | 阈值: 300KB/s
+[2026-12-28 09:29:29] ❌ HTTP测速失败: 东方卫视, http://116.52.173.152:1234/651632648
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/dongfanghd265/51/20191230/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261228090341&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=116.52.173.152&SecurityKey=20261228090341&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db196276e086ece51a073edd02fdb0b3&ddCalcu=3dbbv01ab9wd6af22706ded0e8367e0cae15&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:30] ❌ HTTP测速失败: 北京卫视, http://116.52.173.152:1234/630287636
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/bjws/51/20251127/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261228091445&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=116.52.173.152&SecurityKey=20261228091445&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7d9d882d9b910c0bb579406829d6f4db&ddCalcu=b7ddv49afdw68ad8922d896b0941907c50bb&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:30] ❌ HTTP测速失败: 江苏卫视, http://116.52.173.152:1234/623899368
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/jswshd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261228092115&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=116.52.173.152&SecurityKey=20261228092115&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3292e0ec707d506d640b35beb3505da4&ddCalcu=43a2vd9a52b0ea503ebce7b0573db500466d&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:30] 🚫 未达阈值 HTTP测速: 三沙卫视, http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
+   速度: 196.29KB/s | 数据量: 0.2KB | 总耗时: 0.39s | 阈值: 300KB/s
+[2026-12-28 09:29:31] 🚫 未达阈值 HTTP测速: 广安公共, http://live1.gatv.com.cn:85/live/GGPD.m3u8
+   速度: 1.10KB/s | 数据量: 0.2KB | 总耗时: 0.66s | 阈值: 300KB/s
+[2026-12-28 09:29:31] ✅ HTTPS测速成功: RTHK 31, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
+   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:29:31] ✅ HTTPS测速成功: RTHK 32, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.08s | 证书: 有效
+[2026-12-28 09:29:31] ✅ HTTPS测速成功: 澳门资讯, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708901.m3u8
+   速度: 6478.52KB/s | 数据量: 6.5KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:29:32] ✅ HTTPS测速成功: 澳门综艺, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709864.m3u8
+   速度: 6434.57KB/s | 数据量: 6.4KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:29:32] ✅ HTTPS测速成功: 澳视澳门, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708914.m3u8
+   速度: 6477.54KB/s | 数据量: 6.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:29:32] ✅ HTTPS测速成功: 铜陵新闻综合, https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
+   速度: 703.12KB/s | 数据量: 0.7KB | 总耗时: 0.86s | 证书: 有效
+[2026-12-28 09:29:32] ✅ HTTPS测速成功: 寰宇新聞台, https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
+   速度: 564.45KB/s | 数据量: 0.6KB | 总耗时: 0.03s | 证书: 有效
+[2026-12-28 09:29:32] ✅ 通过阈值 HTTP测速: 台视新闻, http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:29:32] ❌ HTTP测速失败: 广东卫视, http://116.52.173.152:1234/608831231
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/gdwshd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261228063444&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=116.52.173.152&SecurityKey=20261228063444&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ca2aca4b358dedd5b1bb110812ec90f5&ddCalcu=5cfav02a9aaccaea241b8305181dbebd1db5&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:32] ❌ HTTP测速失败: 河北卫视, http://116.52.173.152:1234/962042070
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/hbws/51/20251225/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261228063522&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=116.52.173.152&SecurityKey=20261228063522&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c1623b46625580428b05351eb53b97ed&ddCalcu=dce1v76a92cb3a3b54b6e61255355800b482&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:32] 🚫 未达阈值 HTTP测速: 中天娱乐, http://61.221.215.25:8800/hls/47/index.m3u8
+   速度: 251.95KB/s | 数据量: 0.3KB | 总耗时: 0.31s | 阈值: 300KB/s
+[2026-12-28 09:29:32] ✅ HTTPS测速成功: HBO, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+   速度: 6515.62KB/s | 数据量: 6.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: HBO, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: Love Nature, https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
+   速度: 1568.36KB/s | 数据量: 1.6KB | 总耗时: 0.14s | 证书: 有效
+[2026-12-28 09:29:33] ❌ HTTP测速失败: 湖北卫视, http://116.52.173.152:1234/947472496
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/hbwshd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261228092513&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=116.52.173.152&SecurityKey=20261228092513&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=25571a55d42d89cde7c15af3f4d6719b&ddCalcu=b295v15a77y61ada45f53df4a25d18c97ced&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:33] ❌ HTTP测速失败: 江西卫视, http://116.52.173.152:1234/783847495
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261228065837&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=116.52.173.152&SecurityKey=20261228065837&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cbcdd9e18f25d79d7444f65b92a5bc23&ddCalcu=3c2bvccabdy5daa92e91b85f62f54d47497d&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: 人间卫视, https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+   速度: 574.22KB/s | 数据量: 0.6KB | 总耗时: 0.66s | 证书: 有效
+[2026-12-28 09:29:33] ✅ 通过阈值 HTTP测速: 亚洲新闻台, http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
    速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.03s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 亚洲新闻, https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-   速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.04s | 证书: 有效
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 东森美洲, http://38.64.72.148/hls/modn/list/2016/chunklist1.m3u8
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ HTTPS测速成功: 2026-12-27 05:14:38, https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
-   速度: 80525.40KB/s | 数据量: 2094.7KB | 总耗时: 0.12s | 证书: 有效
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: CCTV17, http://121.57.88.206:898/hls/17/index.m3u8
-   速度: 240.23KB/s | 数据量: 0.2KB | 总耗时: 1.43s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 东森美洲, http://38.64.72.148/hls/modn/list/2016/chunklist0.m3u8
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 东森美洲, http://38.64.72.148:80/hls/modn/list/2016/chunklist0.m3u8
-   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: 东森美洲, http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:48] 🚫 未达阈值 HTTP测速: 东森美洲, http://38.64.72.148:80/hls/modn/list/2016/playlist.m3u8
-   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:48] ✅ 通过阈值 HTTP测速: 中旺电视, http://38.64.72.148:80/hls/modn/list/4010/chunklist1.m3u8
-   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.07s | 阈值: 300KB/s
-[2026-12-28 00:28:49] ✅ 通过阈值 HTTP测速: 亚洲新闻台, http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-   速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.20s | 阈值: 300KB/s
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: Discovery, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477713.m3u8
-   速度: 6552.73KB/s | 数据量: 6.6KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: NBC News Now, https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
-   速度: 2166.02KB/s | 数据量: 2.2KB | 总耗时: 0.11s | 证书: 有效
-[2026-12-28 00:28:49] 🚫 未达阈值 HTTP测速: 夹江新闻综合, http://tvfile.swrmt.cn/nmip-media/channellive/channel100064/playlist.m3u8
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 1.25s | 阈值: 300KB/s
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: Sky News, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709106.m3u8
-   速度: 6519.53KB/s | 数据量: 6.5KB | 总耗时: 0.11s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: CGTN (中國環球電視網)記錄頻道, https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-   速度: 292.97KB/s | 数据量: 0.3KB | 总耗时: 0.29s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: TRT World, https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
-   速度: 334091.80KB/s | 数据量: 334.1KB | 总耗时: 0.10s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: 铜陵新闻综合, https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
-   速度: 556.03KB/s | 数据量: 0.7KB | 总耗时: 0.85s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: ZooMoo, https://zoomoo-samsungau.amagi.tv:443/playlist1080p.m3u8
-   速度: 525.39KB/s | 数据量: 0.5KB | 总耗时: 0.27s | 证书: 有效
-[2026-12-28 00:28:49] ✅ 通过阈值 HTTP测速: 半岛新闻 (1080p), http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
-   速度: 375.98KB/s | 数据量: 0.4KB | 总耗时: 0.56s | 阈值: 300KB/s
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: RTM Apetito, https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: 亚洲新闻, https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+   速度: 546.88KB/s | 数据量: 0.5KB | 总耗时: 0.09s | 证书: 有效
+[2026-12-28 09:29:33] ✅ 通过阈值 HTTP测速: 亚洲新闻台, http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+   速度: 357.62KB/s | 数据量: 0.5KB | 总耗时: 0.21s | 阈值: 300KB/s
+[2026-12-28 09:29:33] 🚫 未达阈值 HTTP测速: 东森美洲, http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:29:33] ✅ 通过阈值 HTTP测速: 东森美洲, http://38.64.72.148/hls/modn/list/2016/chunklist1.m3u8
+   速度: 386.72KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:29:33] ✅ 通过阈值 HTTP测速: 中旺电视, http://38.64.72.148:80/hls/modn/list/4010/chunklist1.m3u8
+   速度: 385.74KB/s | 数据量: 0.4KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:29:33] 🚫 未达阈值 HTTP测速: 东森美洲, http://38.64.72.148:80/hls/modn/list/2016/playlist.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.06s | 阈值: 300KB/s
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: CGTN (中國環球電視網)記錄頻道, https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+   速度: 292.97KB/s | 数据量: 0.3KB | 总耗时: 0.22s | 证书: 有效
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: Discovery, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477713.m3u8
+   速度: 6480.47KB/s | 数据量: 6.5KB | 总耗时: 0.08s | 证书: 有效
+[2026-12-28 09:29:33] ✅ HTTPS测速成功: CNN, https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+   速度: 25319.34KB/s | 数据量: 25.3KB | 总耗时: 0.16s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: Bloomberg Originals, https://jmp2.uk/stvp-USAJ30000041W
+   速度: 1814.45KB/s | 数据量: 1.8KB | 总耗时: 0.33s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: NBC News Now, https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
+   速度: 2229.49KB/s | 数据量: 2.2KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: Sky News, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709106.m3u8
+   速度: 6520.51KB/s | 数据量: 6.5KB | 总耗时: 0.10s | 证书: 有效
+[2026-12-28 09:29:34] ✅ 通过阈值 HTTP测速: 半岛新闻 (1080p), http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
+   速度: 375.98KB/s | 数据量: 0.4KB | 总耗时: 0.10s | 阈值: 300KB/s
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: TRT World, https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
+   速度: 183437.96KB/s | 数据量: 334.1KB | 总耗时: 0.27s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: ZooMoo, https://zoomoo-samsungau.amagi.tv:443/playlist1080p.m3u8
+   速度: 1496.09KB/s | 数据量: 1.5KB | 总耗时: 0.24s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: RTM Apetito, https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.23s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: RTM Aura, https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
+   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.24s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: RTM Fitrah, https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
+   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
+[2026-12-28 09:29:34] ✅ HTTPS测速成功: RTM Junior, https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
    速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: RTM Aura, https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
-   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:49] ✅ HTTPS测速成功: RTM Fitrah, https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
-   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: Bloomberg Originals, https://jmp2.uk/stvp-USAJ30000041W
-   速度: 1814.45KB/s | 数据量: 1.8KB | 总耗时: 0.96s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: CNN, https://jmp2.uk/stvp-ATBD800001VA
-   速度: 1023.44KB/s | 数据量: 1.0KB | 总耗时: 0.97s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: KBS World, https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605077.m3u8
-   速度: 6387.70KB/s | 数据量: 6.4KB | 总耗时: 1.09s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: RTM Junior, https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
+[2026-12-28 09:29:35] ✅ HTTPS测速成功: RTM Lead, https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
    速度: 645.51KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: CNN, https://jmp2.uk/stvp-GBBD8000016N
-   速度: 1023.44KB/s | 数据量: 1.0KB | 总耗时: 1.05s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: RTM Lead, https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
+[2026-12-28 09:29:35] ✅ HTTPS测速成功: RTM Roll, https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
+   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.23s | 证书: 有效
+[2026-12-28 09:29:35] ✅ HTTPS测速成功: RTM Snap, https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
    速度: 645.51KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: RTM Roll, https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
-   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:50] ✅ HTTPS测速成功: RTM Snap, https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
-   速度: 647.46KB/s | 数据量: 0.6KB | 总耗时: 0.22s | 证书: 有效
-[2026-12-28 00:28:51] ✅ HTTPS测速成功: 成都高新电视, https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.74s | 证书: 有效
-[2026-12-28 00:28:56] ✅ HTTPS测速成功: 火影忍者, https://huyazhibo.de5.net/?id=29465866
-   速度: 330.07KB/s | 数据量: 2048.0KB | 总耗时: 8.18s | 证书: 有效
+[2026-12-28 09:29:35] ✅ HTTPS测速成功: 成都高新电视, https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.06s | 证书: 有效
+[2026-12-28 09:29:38] ❌ HTTP测速失败: 辽宁卫视, http://116.52.173.152:1234/630291707
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/lnwshd265/54/20200407/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261228063450&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=116.52.173.152&SecurityKey=20261228063450&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7fc7d28cbda7430ec4f5712996a2cce9&ddCalcu=97efvccac7x2daa2689c9b2d1a7754f340ce&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:38] ❌ HTTP测速失败: 山东教育卫视, http://116.52.173.152:1234/609154353
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261228090725&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=116.52.173.152&SecurityKey=20261228090725&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=007c3266aa625eb3526082b4ddb27d53&ddCalcu=3050vd7a7cb23ab2d6d64aba2682056e2b53&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:39] ❌ HTTP测速失败: 兵团卫视, http://116.52.173.152:1234/956923145
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/btws/51/20250804/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261228064157&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=116.52.173.152&SecurityKey=20261228064157&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bdf5528a0905dbb7d5540caef13c45ac&ddCalcu=cbadv5fa45dc5a3218fae0a9c0054d5b5bd7&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:39] ❌ HTTP测速失败: 陕西卫视, http://116.52.173.152:1234/738910838
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261228092930&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=116.52.173.152&SecurityKey=20261228092930&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d448729a7072a3fd349dac27a70abbdc&ddCalcu=cdd4vb4ab8ka7a0279aa7720c7a2da934f3d&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:42] ❌ HTTP测速失败: 四海钓鱼, http://116.52.173.152:1234/637444975
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261228064701&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=116.52.173.152&SecurityKey=20261228064701&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2a92072dc29e4446afa970d560a1bcc5&ddCalcu=52cavc9ab2l10aa7026d5cd2097e94a4f4a6&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:42] ❌ HTTP测速失败: 快乐垂钓, http://116.52.173.152:1234/961930263
+   错误: HTTPConnectionPool(host='gslbmgsplive.miguvideo.com', port=80): Max retries exceeded with url: /migu/kailu/ydcmklcd/51/20251225/index.m3u8?msisdn=3cd8cb0f8b6bfe00418ec00f346afa3d&mdspid=&spid=600603&netType=0&sid=5910022317&pid=2028597139&timestamp=20261228063021&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930263&ParentNodeID=-99&assertID=5910022317&client_ip=116.52.173.152&SecurityKey=20261228063021&promotionId=&mvid=5900006783&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5ce7a16e96e31231da203f37ebcb7522&ddCalcu=252cv5ea77abaac1b6ee7936fe330122a3d1&sv=10004&ct=android (Caused by NewConnectionError("HTTPConnection(host='gslbmgsplive.miguvideo.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: 116.52.173.152
+[2026-12-28 09:29:43] ✅ HTTPS测速成功: 火影忍者, https://huyazhibo.de5.net/?id=29465866
+   速度: 278.52KB/s | 数据量: 2048.0KB | 总耗时: 10.03s | 证书: 有效
